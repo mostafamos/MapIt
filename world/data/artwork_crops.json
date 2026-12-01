@@ -1,0 +1,129 @@
+{
+  "reference_size": [
+    1280,
+    720
+  ],
+  "illustration_boxes": {
+    "refrigeration": [
+      775,
+      610,
+      829,
+      695
+    ],
+    "mosfet": [
+      929,
+      431,
+      1000,
+      494
+    ],
+    "movable-type-printing": [
+      1201,
+      343,
+      1267,
+      414
+    ],
+    "zero": [
+      421,
+      550,
+      464,
+      593
+    ],
+    "optics": [
+      460,
+      420,
+      500,
+      473
+    ],
+    "desalination": [
+      736,
+      521,
+      815,
+      590
+    ],
+    "alternating-current": [
+      948,
+      171,
+      1028,
+      240
+    ],
+    "combustion-engines": [
+      1180,
+      61,
+      1267,
+      127
+    ],
+    "reinforced-concrete": [
+      1043,
+      624,
+      1124,
+      689
+    ],
+    "steam-engine": [
+      461,
+      131,
+      522,
+      178
+    ],
+    "hydraulics": [
+      477,
+      202,
+      525,
+      262
+    ],
+    "industrial-steel": [
+      738,
+      220,
+      791,
+      265
+    ],
+    "electric-generator": [
+      715,
+      304,
+      800,
+      362
+    ],
+    "sewers": [
+      456,
+      308,
+      526,
+      365
+    ],
+    "vaccination": [
+      682,
+      45,
+      746,
+      96
+    ],
+    "penicillin": [
+      441,
+      41,
+      525,
+      101
+    ],
+    "insulin": [
+      224,
+      73,
+      273,
+      146
+    ],
+    "safety-elevator": [
+      229,
+      345,
+      284,
+      405
+    ],
+    "air-conditioning": [
+      205,
+      224,
+      287,
+      290
+    ],
+    "powered-flight": [
+      1175,
+      197,
+      1266,
+      249
+    ]
+  },
+  "note": "Candidate crops from the inline image. Review against the uploaded original. Use illustration-only crops and draw corrected labels from inventions.json."
+}

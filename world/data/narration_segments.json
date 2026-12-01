@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "cues": [
+      "opening"
+    ],
+    "text": "What if you woke up tomorrow with no electricity, no cars, no internet, and no refrigerators? Let's travel around the world and meet the brilliant minds who changed our lives! Keep an eye on the map as we head west, and see how ideas connect across oceans and centuries."
+  },
+  {
+    "id": 2,
+    "cues": [
+      "refrigeration"
+    ],
+    "text": "In Australia, James Harrison pioneered refrigeration, keeping our food fresh."
+  },
+  {
+    "id": 3,
+    "cues": [
+      "lithium-ion-batteries"
+    ],
+    "text": "In Japan, Akira Yoshino helped develop lithium-ion batteries, powering phones and electric cars."
+  },
+  {
+    "id": 4,
+    "cues": [
+      "mosfet"
+    ],
+    "text": "South Korea's Dawon Kahng and Egypt's Mohamed Atalla created the MOSFET, the tiny transistor inside modern computer chips."
+  },
+  {
+    "id": 5,
+    "cues": [
+      "papermaking",
+      "movable-type-printing"
+    ],
+    "text": "In China, Cai Lun improved papermaking, while Bi Sheng pioneered movable-type printing. Johannes Gutenberg later transformed printing in Germany."
+  },
+  {
+    "id": 6,
+    "cues": [
+      "zero"
+    ],
+    "text": "In India, Brahmagupta established mathematical rules for zero, helping make modern computing possible. Try writing one hundred without a zero. That little symbol does a lot of work!"
+  },
+  {
+    "id": 7,
+    "cues": [
+      "algebra"
+    ],
+    "text": "In Baghdad, Al-Khwarizmi developed algebra, essential to engineering and computer programming."
+  },
+  {
+    "id": 8,
+    "cues": [
+      "optics"
+    ],
+    "text": "Working in Egypt, Ibn al-Haytham transformed optics, helping lay the foundations for cameras."
+  },
+  {
+    "id": 9,
+    "cues": [
+      "desalination"
+    ],
+    "text": "British engineer Robert Silver pioneered desalination technology deployed in Kuwait, turning seawater into drinking water."
+  },
+  {
+    "id": 10,
+    "cues": [
+      "nuclear-reactor"
+    ],
+    "text": "In Italy, Enrico Fermi helped develop the first nuclear reactor alongside scientists including Canada's Walter Zinn."
+  },
+  {
+    "id": 11,
+    "cues": [
+      "alternating-current"
+    ],
+    "text": "Born in today's Croatia, Nikola Tesla pioneered alternating-current systems that power our cities."
+  },
+  {
+    "id": 12,
+    "cues": [
+      "combustion-engines"
+    ],
+    "text": "In Germany, Otto and Diesel developed engines that power cars and trucks."
+  },
+  {
+    "id": 13,
+    "cues": [
+      "industrial-fertilizer"
+    ],
+    "text": "Haber and Bosch made fertilizer production possible on an industrial scale."
+  },
+  {
+    "id": 14,
+    "cues": [
+      "x-rays"
+    ],
+    "text": "Wilhelm Röntgen discovered X-rays, allowing doctors to see inside our bodies."
+  },
+  {
+    "id": 15,
+    "cues": [
+      "jet-engines"
+    ],
+    "text": "Hans von Ohain and Britain's Frank Whittle independently developed jet engines."
+  },
+  {
+    "id": 16,
+    "cues": [
+      "reinforced-concrete"
+    ],
+    "text": "In France, Joseph Monier pioneered reinforced concrete, used in buildings and bridges."
+  },
+  {
+    "id": 17,
+    "cues": [
+      "steam-engine"
+    ],
+    "text": "Britain's James Watt improved steam engines, transforming factories."
+  },
+  {
+    "id": 18,
+    "cues": [
+      "hydraulics"
+    ],
+    "text": "Bramah and Armstrong pioneered hydraulics, giving enormous strength to cranes and excavators."
+  },
+  {
+    "id": 19,
+    "cues": [
+      "industrial-steel",
+      "electric-generator"
+    ],
+    "text": "Henry Bessemer made steel cheaper. Michael Faraday discovered how to generate electricity."
+  },
+  {
+    "id": 20,
+    "cues": [
+      "sewers"
+    ],
+    "text": "Joseph Bazalgette built modern sewers, making cities healthier. Some of the ideas that changed everyday life are the ones we rarely see."
+  },
+  {
+    "id": 21,
+    "cues": [
+      "vaccination",
+      "penicillin"
+    ],
+    "text": "Edward Jenner pioneered vaccination. Alexander Fleming discovered penicillin, later developed into medicine by other scientists."
+  },
+  {
+    "id": 22,
+    "cues": [
+      "fiber-optics",
+      "world-wide-web"
+    ],
+    "text": "Chinese-born Charles Kao pioneered fiber-optic communication. Britain's Tim Berners-Lee invented the World Wide Web."
+  },
+  {
+    "id": 23,
+    "cues": [
+      "insulin"
+    ],
+    "text": "In Canada, Frederick Banting and his team discovered insulin treatment, saving countless lives."
+  },
+  {
+    "id": 24,
+    "cues": [
+      "telephone"
+    ],
+    "text": "Scottish-born Alexander Graham Bell helped develop the telephone, connecting people across continents."
+  },
+  {
+    "id": 25,
+    "cues": [
+      "safety-elevator",
+      "air-conditioning"
+    ],
+    "text": "In America, Elisha Otis developed the safety elevator. Willis Carrier pioneered modern air conditioning."
+  },
+  {
+    "id": 26,
+    "cues": [
+      "powered-flight"
+    ],
+    "text": "And the Wright brothers achieved powered flight, allowing humanity to conquer the skies! In a little over a century, flight went from an experiment to a way to cross oceans."
+  },
+  {
+    "id": 27,
+    "cues": [
+      "closing-curiosity"
+    ],
+    "text": "Look around you. Almost everything you use began with someone's curiosity."
+  },
+  {
+    "id": 28,
+    "cues": [
+      "closing-question"
+    ],
+    "text": "Who knows? The next great inventor could be you!"
+  }
+]

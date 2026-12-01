@@ -1,0 +1,29 @@
+{
+  "state": "COMPLETE",
+  "title": "The Inventions That Built Our World",
+  "language": "en",
+  "source": "source/infographic.png",
+  "narration": "narration/narration.txt",
+  "narration_chars": 3085,
+  "narration_words": 434,
+  "invention_cues": 30,
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "audio_received": true,
+  "aligned_cues": 30,
+  "original_audio_seconds": 242.860375,
+  "master_audio_seconds": 155.9893125,
+  "audio_speed_factor": 1.556797679,
+  "caption_count": 78,
+  "timeline": "data/timeline.json",
+  "artwork_crops": 20,
+  "route_anchors": 30,
+  "final_video": "deliverables/The-Inventions-That-Built-Our-World.mp4",
+  "final_video_seconds": 156,
+  "video_frames": 4680,
+  "reviewed_invention_cards": 30,
+  "audio_offset_seconds": 0.0
+}

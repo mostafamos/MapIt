@@ -1,0 +1,5831 @@
+{
+  "language": "en",
+  "duration_seconds": 155.9893125,
+  "script_paragraphs": [
+    {
+      "id": 1,
+      "cues": [
+        "opening"
+      ],
+      "text": "What if you woke up tomorrow with no electricity, no cars, no internet, and no refrigerators? Let's travel around the world and meet the brilliant minds who changed our lives! Keep an eye on the map as we head west, and see how ideas connect across oceans and centuries.",
+      "start": 0.054,
+      "end": 13.445,
+      "coverage": 1.0
+    },
+    {
+      "id": 2,
+      "cues": [
+        "refrigeration"
+      ],
+      "text": "In Australia, James Harrison pioneered refrigeration, keeping our food fresh.",
+      "start": 14.066,
+      "end": 17.188,
+      "coverage": 1.0
+    },
+    {
+      "id": 3,
+      "cues": [
+        "lithium-ion-batteries"
+      ],
+      "text": "In Japan, Akira Yoshino helped develop lithium-ion batteries, powering phones and electric cars.",
+      "start": 17.769,
+      "end": 22.293,
+      "coverage": 1.0
+    },
+    {
+      "id": 4,
+      "cues": [
+        "mosfet"
+      ],
+      "text": "South Korea's Dawon Kahng and Egypt's Mohamed Atalla created the MOSFET, the tiny transistor inside modern computer chips.",
+      "start": 22.893,
+      "end": 28.538,
+      "coverage": 0.833
+    },
+    {
+      "id": 5,
+      "cues": [
+        "papermaking",
+        "movable-type-printing"
+      ],
+      "text": "In China, Cai Lun improved papermaking, while Bi Sheng pioneered movable-type printing. Johannes Gutenberg later transformed printing in Germany.",
+      "start": 29.194,
+      "end": 36.179,
+      "coverage": 0.8
+    },
+    {
+      "id": 6,
+      "cues": [
+        "zero"
+      ],
+      "text": "In India, Brahmagupta established mathematical rules for zero, helping make modern computing possible. Try writing one hundred without a zero. That little symbol does a lot of work!",
+      "start": 36.64,
+      "end": 45.446,
+      "coverage": 0.929
+    },
+    {
+      "id": 7,
+      "cues": [
+        "algebra"
+      ],
+      "text": "In Baghdad, Al-Khwarizmi developed algebra, essential to engineering and computer programming.",
+      "start": 46.347,
+      "end": 50.61,
+      "coverage": 1.0
+    },
+    {
+      "id": 8,
+      "cues": [
+        "optics"
+      ],
+      "text": "Working in Egypt, Ibn al-Haytham transformed optics, helping lay the foundations for cameras.",
+      "start": 51.071,
+      "end": 55.194,
+      "coverage": 0.929
+    },
+    {
+      "id": 9,
+      "cues": [
+        "desalination"
+      ],
+      "text": "British engineer Robert Silver pioneered desalination technology deployed in Kuwait, turning seawater into drinking water.",
+      "start": 55.958,
+      "end": 61.4,
+      "coverage": 1.0
+    },
+    {
+      "id": 10,
+      "cues": [
+        "nuclear-reactor"
+      ],
+      "text": "In Italy, Enrico Fermi helped develop the first nuclear reactor alongside scientists including Canada's Walter Zinn.",
+      "start": 62.021,
+      "end": 67.563,
+      "coverage": 1.0
+    },
+    {
+      "id": 11,
+      "cues": [
+        "alternating-current"
+      ],
+      "text": "Born in today's Croatia, Nikola Tesla pioneered alternating-current systems that power our cities.",
+      "start": 68.423,
+      "end": 72.725,
+      "coverage": 1.0
+    },
+    {
+      "id": 12,
+      "cues": [
+        "combustion-engines"
+      ],
+      "text": "In Germany, Otto and Diesel developed engines that power cars and trucks.",
+      "start": 73.445,
+      "end": 76.507,
+      "coverage": 1.0
+    },
+    {
+      "id": 13,
+      "cues": [
+        "industrial-fertilizer"
+      ],
+      "text": "Haber and Bosch made fertilizer production possible on an industrial scale.",
+      "start": 77.207,
+      "end": 80.108,
+      "coverage": 1.0
+    },
+    {
+      "id": 14,
+      "cues": [
+        "x-rays"
+      ],
+      "text": "Wilhelm Röntgen discovered X-rays, allowing doctors to see inside our bodies.",
+      "start": 80.928,
+      "end": 84.53,
+      "coverage": 0.917
+    },
+    {
+      "id": 15,
+      "cues": [
+        "jet-engines"
+      ],
+      "text": "Hans von Ohain and Britain's Frank Whittle independently developed jet engines.",
+      "start": 85.086,
+      "end": 88.329,
+      "coverage": 0.909
+    },
+    {
+      "id": 16,
+      "cues": [
+        "reinforced-concrete"
+      ],
+      "text": "In France, Joseph Monier pioneered reinforced concrete, used in buildings and bridges.",
+      "start": 88.989,
+      "end": 92.892,
+      "coverage": 0.917
+    },
+    {
+      "id": 17,
+      "cues": [
+        "steam-engine"
+      ],
+      "text": "Britain's James Watt improved steam engines, transforming factories.",
+      "start": 93.773,
+      "end": 95.935,
+      "coverage": 0.875
+    },
+    {
+      "id": 18,
+      "cues": [
+        "hydraulics"
+      ],
+      "text": "Bramah and Armstrong pioneered hydraulics, giving enormous strength to cranes and excavators.",
+      "start": 97.056,
+      "end": 100.659,
+      "coverage": 0.917
+    },
+    {
+      "id": 19,
+      "cues": [
+        "industrial-steel",
+        "electric-generator"
+      ],
+      "text": "Henry Bessemer made steel cheaper. Michael Faraday discovered how to generate electricity.",
+      "start": 101.459,
+      "end": 105.363,
+      "coverage": 1.0
+    },
+    {
+      "id": 20,
+      "cues": [
+        "sewers"
+      ],
+      "text": "Joseph Bazalgette built modern sewers, making cities healthier. Some of the ideas that changed everyday life are the ones we rarely see.",
+      "start": 105.863,
+      "end": 112.228,
+      "coverage": 1.0
+    },
+    {
+      "id": 21,
+      "cues": [
+        "vaccination",
+        "penicillin"
+      ],
+      "text": "Edward Jenner pioneered vaccination. Alexander Fleming discovered penicillin, later developed into medicine by other scientists.",
+      "start": 112.769,
+      "end": 118.321,
+      "coverage": 1.0
+    },
+    {
+      "id": 22,
+      "cues": [
+        "fiber-optics",
+        "world-wide-web"
+      ],
+      "text": "Chinese-born Charles Kao pioneered fiber-optic communication. Britain's Tim Berners-Lee invented the World Wide Web.",
+      "start": 119.282,
+      "end": 125.328,
+      "coverage": 0.941
+    },
+    {
+      "id": 23,
+      "cues": [
+        "insulin"
+      ],
+      "text": "In Canada, Frederick Banting and his team discovered insulin treatment, saving countless lives.",
+      "start": 125.968,
+      "end": 130.132,
+      "coverage": 1.0
+    },
+    {
+      "id": 24,
+      "cues": [
+        "telephone"
+      ],
+      "text": "Scottish-born Alexander Graham Bell helped develop the telephone, connecting people across continents.",
+      "start": 130.853,
+      "end": 135.196,
+      "coverage": 1.0
+    },
+    {
+      "id": 25,
+      "cues": [
+        "safety-elevator",
+        "air-conditioning"
+      ],
+      "text": "In America, Elisha Otis developed the safety elevator. Willis Carrier pioneered modern air conditioning.",
+      "start": 135.917,
+      "end": 141.282,
+      "coverage": 1.0
+    },
+    {
+      "id": 26,
+      "cues": [
+        "powered-flight"
+      ],
+      "text": "And the Wright brothers achieved powered flight, allowing humanity to conquer the skies! In a little over a century, flight went from an experiment to a way to cross oceans.",
+      "start": 141.846,
+      "end": 149.74,
+      "coverage": 1.0
+    },
+    {
+      "id": 27,
+      "cues": [
+        "closing-curiosity"
+      ],
+      "text": "Look around you. Almost everything you use began with someone's curiosity.",
+      "start": 150.16,
+      "end": 153.306,
+      "coverage": 1.0
+    },
+    {
+      "id": 28,
+      "cues": [
+        "closing-question"
+      ],
+      "text": "Who knows? The next great inventor could be you!",
+      "start": 153.766,
+      "end": 155.81,
+      "coverage": 1.0
+    }
+  ],
+  "words": [
+    {
+      "word": "What",
+      "start": 0.054,
+      "end": 0.174,
+      "score": 0.877
+    },
+    {
+      "word": "if",
+      "start": 0.194,
+      "end": 0.254,
+      "score": 0.939
+    },
+    {
+      "word": "you",
+      "start": 0.274,
+      "end": 0.354,
+      "score": 0.992
+    },
+    {
+      "word": "woke",
+      "start": 0.394,
+      "end": 0.534,
+      "score": 0.88
+    },
+    {
+      "word": "up",
+      "start": 0.574,
+      "end": 0.655,
+      "score": 0.788
+    },
+    {
+      "word": "tomorrow",
+      "start": 0.675,
+      "end": 0.995,
+      "score": 0.91
+    },
+    {
+      "word": "with",
+      "start": 1.035,
+      "end": 1.175,
+      "score": 0.84
+    },
+    {
+      "word": "no",
+      "start": 1.255,
+      "end": 1.355,
+      "score": 0.964
+    },
+    {
+      "word": "electricity,",
+      "start": 1.375,
+      "end": 1.856,
+      "score": 0.842
+    },
+    {
+      "word": "no",
+      "start": 2.216,
+      "end": 2.336,
+      "score": 0.764
+    },
+    {
+      "word": "cars,",
+      "start": 2.376,
+      "end": 2.676,
+      "score": 0.824
+    },
+    {
+      "word": "no",
+      "start": 3.037,
+      "end": 3.137,
+      "score": 0.985
+    },
+    {
+      "word": "internet,",
+      "start": 3.177,
+      "end": 3.557,
+      "score": 0.825
+    },
+    {
+      "word": "and",
+      "start": 4.017,
+      "end": 4.117,
+      "score": 0.689
+    },
+    {
+      "word": "no",
+      "start": 4.177,
+      "end": 4.318,
+      "score": 0.859
+    },
+    {
+      "word": "refrigerators?",
+      "start": 4.378,
+      "end": 4.938,
+      "score": 0.937
+    },
+    {
+      "word": "Let's",
+      "start": 5.378,
+      "end": 5.579,
+      "score": 0.81
+    },
+    {
+      "word": "travel",
+      "start": 5.619,
+      "end": 5.859,
+      "score": 0.82
+    },
+    {
+      "word": "around",
+      "start": 5.879,
+      "end": 6.079,
+      "score": 0.82
+    },
+    {
+      "word": "the",
+      "start": 6.099,
+      "end": 6.159,
+      "score": 0.999
+    },
+    {
+      "word": "world",
+      "start": 6.179,
+      "end": 6.399,
+      "score": 0.634
+    },
+    {
+      "word": "and",
+      "start": 6.64,
+      "end": 6.72,
+      "score": 0.844
+    },
+    {
+      "word": "meet",
+      "start": 6.74,
+      "end": 6.88,
+      "score": 0.874
+    },
+    {
+      "word": "the",
+      "start": 6.9,
+      "end": 6.98,
+      "score": 0.825
+    },
+    {
+      "word": "brilliant",
+      "start": 7.02,
+      "end": 7.3,
+      "score": 0.925
+    },
+    {
+      "word": "minds",
+      "start": 7.34,
+      "end": 7.62,
+      "score": 0.872
+    },
+    {
+      "word": "who",
+      "start": 7.68,
+      "end": 7.78,
+      "score": 0.99
+    },
+    {
+      "word": "changed",
+      "start": 7.821,
+      "end": 8.081,
+      "score": 0.832
+    },
+    {
+      "word": "our",
+      "start": 8.121,
+      "end": 8.201,
+      "score": 0.911
+    },
+    {
+      "word": "lives.",
+      "start": 8.241,
+      "end": 8.501,
+      "score": 0.91
+    },
+    {
+      "word": "Keep",
+      "start": 9.082,
+      "end": 9.222,
+      "score": 0.876
+    },
+    {
+      "word": "an",
+      "start": 9.242,
+      "end": 9.302,
+      "score": 0.751
+    },
+    {
+      "word": "eye",
+      "start": 9.442,
+      "end": 9.542,
+      "score": 0.685
+    },
+    {
+      "word": "on",
+      "start": 9.602,
+      "end": 9.662,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 9.682,
+      "end": 9.742,
+      "score": 0.998
+    },
+    {
+      "word": "map",
+      "start": 9.782,
+      "end": 9.962,
+      "score": 0.913
+    },
+    {
+      "word": "as",
+      "start": 10.062,
+      "end": 10.122,
+      "score": 0.762
+    },
+    {
+      "word": "we",
+      "start": 10.162,
+      "end": 10.243,
+      "score": 0.99
+    },
+    {
+      "word": "head",
+      "start": 10.283,
+      "end": 10.403,
+      "score": 0.852
+    },
+    {
+      "word": "west",
+      "start": 10.443,
+      "end": 10.703,
+      "score": 0.92
+    },
+    {
+      "word": "and",
+      "start": 10.963,
+      "end": 11.043,
+      "score": 0.836
+    },
+    {
+      "word": "see",
+      "start": 11.083,
+      "end": 11.203,
+      "score": 0.998
+    },
+    {
+      "word": "how",
+      "start": 11.243,
+      "end": 11.364,
+      "score": 0.887
+    },
+    {
+      "word": "ideas",
+      "start": 11.444,
+      "end": 11.764,
+      "score": 0.865
+    },
+    {
+      "word": "connect",
+      "start": 11.824,
+      "end": 12.124,
+      "score": 0.939
+    },
+    {
+      "word": "across",
+      "start": 12.204,
+      "end": 12.424,
+      "score": 0.92
+    },
+    {
+      "word": "oceans",
+      "start": 12.565,
+      "end": 12.825,
+      "score": 0.8
+    },
+    {
+      "word": "and",
+      "start": 12.945,
+      "end": 13.025,
+      "score": 0.867
+    },
+    {
+      "word": "centuries.",
+      "start": 13.085,
+      "end": 13.445,
+      "score": 0.911
+    },
+    {
+      "word": "In",
+      "start": 14.066,
+      "end": 14.106,
+      "score": 1.0
+    },
+    {
+      "word": "Australia,",
+      "start": 14.166,
+      "end": 14.506,
+      "score": 0.949
+    },
+    {
+      "word": "James",
+      "start": 14.786,
+      "end": 14.967,
+      "score": 0.899
+    },
+    {
+      "word": "Harrison",
+      "start": 14.987,
+      "end": 15.307,
+      "score": 0.808
+    },
+    {
+      "word": "pioneered",
+      "start": 15.367,
+      "end": 15.687,
+      "score": 0.862
+    },
+    {
+      "word": "refrigeration,",
+      "start": 15.727,
+      "end": 16.208,
+      "score": 0.908
+    },
+    {
+      "word": "keeping",
+      "start": 16.408,
+      "end": 16.608,
+      "score": 0.859
+    },
+    {
+      "word": "our",
+      "start": 16.628,
+      "end": 16.708,
+      "score": 0.975
+    },
+    {
+      "word": "food",
+      "start": 16.748,
+      "end": 16.928,
+      "score": 0.848
+    },
+    {
+      "word": "fresh.",
+      "start": 16.968,
+      "end": 17.188,
+      "score": 0.88
+    },
+    {
+      "word": "In",
+      "start": 17.769,
+      "end": 17.809,
+      "score": 1.0
+    },
+    {
+      "word": "Japan,",
+      "start": 17.849,
+      "end": 18.129,
+      "score": 0.944
+    },
+    {
+      "word": "Akira",
+      "start": 18.409,
+      "end": 18.71,
+      "score": 0.76
+    },
+    {
+      "word": "Yoshino",
+      "start": 18.75,
+      "end": 19.09,
+      "score": 0.773
+    },
+    {
+      "word": "helped",
+      "start": 19.31,
+      "end": 19.47,
+      "score": 0.689
+    },
+    {
+      "word": "develop",
+      "start": 19.49,
+      "end": 19.771,
+      "score": 0.737
+    },
+    {
+      "word": "lithium-ion",
+      "start": 19.831,
+      "end": 20.311,
+      "score": 0.773
+    },
+    {
+      "word": "batteries,",
+      "start": 20.351,
+      "end": 20.651,
+      "score": 0.928
+    },
+    {
+      "word": "powering",
+      "start": 21.012,
+      "end": 21.272,
+      "score": 0.923
+    },
+    {
+      "word": "phones",
+      "start": 21.332,
+      "end": 21.572,
+      "score": 0.602
+    },
+    {
+      "word": "and",
+      "start": 21.672,
+      "end": 21.732,
+      "score": 1.0
+    },
+    {
+      "word": "electric",
+      "start": 21.772,
+      "end": 22.032,
+      "score": 0.92
+    },
+    {
+      "word": "cars.",
+      "start": 22.052,
+      "end": 22.293,
+      "score": 0.906
+    },
+    {
+      "word": "South",
+      "start": 22.893,
+      "end": 23.073,
+      "score": 0.793
+    },
+    {
+      "word": "Korea's",
+      "start": 23.093,
+      "end": 23.394,
+      "score": 0.528
+    },
+    {
+      "word": "Dawon",
+      "start": 23.454,
+      "end": 23.674,
+      "score": 0.716
+    },
+    {
+      "word": "Kang",
+      "start": 23.694,
+      "end": 23.914,
+      "score": 0.851
+    },
+    {
+      "word": "and",
+      "start": 24.234,
+      "end": 24.314,
+      "score": 0.937
+    },
+    {
+      "word": "Egypt's",
+      "start": 24.434,
+      "end": 24.695,
+      "score": 0.809
+    },
+    {
+      "word": "Mohammed",
+      "start": 24.775,
+      "end": 25.055,
+      "score": 0.936
+    },
+    {
+      "word": "Atala",
+      "start": 25.095,
+      "end": 25.375,
+      "score": 0.881
+    },
+    {
+      "word": "created",
+      "start": 25.676,
+      "end": 25.996,
+      "score": 0.833
+    },
+    {
+      "word": "the",
+      "start": 26.016,
+      "end": 26.076,
+      "score": 0.996
+    },
+    {
+      "word": "MOSFET,",
+      "start": 26.096,
+      "end": 26.396,
+      "score": 0.87
+    },
+    {
+      "word": "the",
+      "start": 26.696,
+      "end": 26.776,
+      "score": 0.844
+    },
+    {
+      "word": "tiny",
+      "start": 26.816,
+      "end": 27.037,
+      "score": 0.87
+    },
+    {
+      "word": "transistor",
+      "start": 27.077,
+      "end": 27.477,
+      "score": 0.843
+    },
+    {
+      "word": "inside",
+      "start": 27.517,
+      "end": 27.797,
+      "score": 0.923
+    },
+    {
+      "word": "modern",
+      "start": 27.837,
+      "end": 28.037,
+      "score": 0.876
+    },
+    {
+      "word": "computer",
+      "start": 28.058,
+      "end": 28.338,
+      "score": 0.911
+    },
+    {
+      "word": "chips.",
+      "start": 28.358,
+      "end": 28.538,
+      "score": 0.788
+    },
+    {
+      "word": "In",
+      "start": 29.194,
+      "end": 29.254,
+      "score": 0.757
+    },
+    {
+      "word": "China,",
+      "start": 29.294,
+      "end": 29.534,
+      "score": 0.776
+    },
+    {
+      "word": "Kailun",
+      "start": 29.815,
+      "end": 30.175,
+      "score": 0.732
+    },
+    {
+      "word": "improved",
+      "start": 30.235,
+      "end": 30.555,
+      "score": 0.792
+    },
+    {
+      "word": "paper-making,",
+      "start": 30.595,
+      "end": 31.015,
+      "score": 0.852
+    },
+    {
+      "word": "while",
+      "start": 31.276,
+      "end": 31.416,
+      "score": 0.926
+    },
+    {
+      "word": "Baicheng",
+      "start": 31.456,
+      "end": 31.836,
+      "score": 0.595
+    },
+    {
+      "word": "pioneered",
+      "start": 31.856,
+      "end": 32.256,
+      "score": 0.824
+    },
+    {
+      "word": "movable-type",
+      "start": 32.336,
+      "end": 32.817,
+      "score": 0.894
+    },
+    {
+      "word": "printing.",
+      "start": 32.837,
+      "end": 33.097,
+      "score": 0.897
+    },
+    {
+      "word": "Johannes",
+      "start": 33.998,
+      "end": 34.318,
+      "score": 0.699
+    },
+    {
+      "word": "Gutenberg",
+      "start": 34.338,
+      "end": 34.718,
+      "score": 0.834
+    },
+    {
+      "word": "later",
+      "start": 34.778,
+      "end": 34.978,
+      "score": 0.843
+    },
+    {
+      "word": "transformed",
+      "start": 35.018,
+      "end": 35.399,
+      "score": 0.954
+    },
+    {
+      "word": "printing",
+      "start": 35.439,
+      "end": 35.719,
+      "score": 0.739
+    },
+    {
+      "word": "in",
+      "start": 35.779,
+      "end": 35.859,
+      "score": 0.751
+    },
+    {
+      "word": "Germany.",
+      "start": 35.899,
+      "end": 36.179,
+      "score": 0.912
+    },
+    {
+      "word": "In",
+      "start": 36.64,
+      "end": 36.72,
+      "score": 0.584
+    },
+    {
+      "word": "India,",
+      "start": 36.78,
+      "end": 37.02,
+      "score": 1.0
+    },
+    {
+      "word": "Brahmagupta",
+      "start": 37.22,
+      "end": 37.661,
+      "score": 0.831
+    },
+    {
+      "word": "established",
+      "start": 37.761,
+      "end": 38.121,
+      "score": 0.819
+    },
+    {
+      "word": "mathematical",
+      "start": 38.161,
+      "end": 38.601,
+      "score": 0.771
+    },
+    {
+      "word": "rules",
+      "start": 38.641,
+      "end": 38.861,
+      "score": 0.832
+    },
+    {
+      "word": "for",
+      "start": 38.921,
+      "end": 39.022,
+      "score": 0.833
+    },
+    {
+      "word": "zero,",
+      "start": 39.042,
+      "end": 39.322,
+      "score": 0.886
+    },
+    {
+      "word": "helping",
+      "start": 39.682,
+      "end": 39.902,
+      "score": 0.861
+    },
+    {
+      "word": "make",
+      "start": 39.922,
+      "end": 40.102,
+      "score": 0.664
+    },
+    {
+      "word": "modern",
+      "start": 40.162,
+      "end": 40.363,
+      "score": 0.836
+    },
+    {
+      "word": "computing",
+      "start": 40.403,
+      "end": 40.783,
+      "score": 0.827
+    },
+    {
+      "word": "possible.",
+      "start": 40.823,
+      "end": 41.103,
+      "score": 0.987
+    },
+    {
+      "word": "Try",
+      "start": 41.924,
+      "end": 42.104,
+      "score": 0.955
+    },
+    {
+      "word": "writing",
+      "start": 42.144,
+      "end": 42.404,
+      "score": 0.863
+    },
+    {
+      "word": "100",
+      "start": 42.424,
+      "end": 42.925,
+      "score": 0.599
+    },
+    {
+      "word": "without",
+      "start": 43.025,
+      "end": 43.265,
+      "score": 0.876
+    },
+    {
+      "word": "a",
+      "start": 43.285,
+      "end": 43.305,
+      "score": 0.889
+    },
+    {
+      "word": "zero.",
+      "start": 43.345,
+      "end": 43.625,
+      "score": 0.949
+    },
+    {
+      "word": "That",
+      "start": 44.165,
+      "end": 44.266,
+      "score": 0.878
+    },
+    {
+      "word": "little",
+      "start": 44.286,
+      "end": 44.466,
+      "score": 0.916
+    },
+    {
+      "word": "symbol",
+      "start": 44.486,
+      "end": 44.766,
+      "score": 0.892
+    },
+    {
+      "word": "does",
+      "start": 44.826,
+      "end": 44.946,
+      "score": 0.891
+    },
+    {
+      "word": "a",
+      "start": 44.966,
+      "end": 45.006,
+      "score": 0.489
+    },
+    {
+      "word": "lot",
+      "start": 45.026,
+      "end": 45.166,
+      "score": 0.741
+    },
+    {
+      "word": "of",
+      "start": 45.186,
+      "end": 45.226,
+      "score": 1.0
+    },
+    {
+      "word": "work.",
+      "start": 45.266,
+      "end": 45.446,
+      "score": 0.884
+    },
+    {
+      "word": "In",
+      "start": 46.347,
+      "end": 46.407,
+      "score": 0.937
+    },
+    {
+      "word": "Baghdad,",
+      "start": 46.447,
+      "end": 46.808,
+      "score": 0.918
+    },
+    {
+      "word": "Al-Khwarizmi",
+      "start": 47.108,
+      "end": 47.648,
+      "score": 0.738
+    },
+    {
+      "word": "developed",
+      "start": 47.708,
+      "end": 48.008,
+      "score": 0.873
+    },
+    {
+      "word": "algebra,",
+      "start": 48.109,
+      "end": 48.429,
+      "score": 0.842
+    },
+    {
+      "word": "essential",
+      "start": 48.809,
+      "end": 49.169,
+      "score": 0.902
+    },
+    {
+      "word": "to",
+      "start": 49.209,
+      "end": 49.289,
+      "score": 0.512
+    },
+    {
+      "word": "engineering",
+      "start": 49.329,
+      "end": 49.71,
+      "score": 0.897
+    },
+    {
+      "word": "and",
+      "start": 49.79,
+      "end": 49.87,
+      "score": 0.847
+    },
+    {
+      "word": "computer",
+      "start": 49.91,
+      "end": 50.21,
+      "score": 0.906
+    },
+    {
+      "word": "programming.",
+      "start": 50.25,
+      "end": 50.61,
+      "score": 0.942
+    },
+    {
+      "word": "Working",
+      "start": 51.071,
+      "end": 51.311,
+      "score": 0.926
+    },
+    {
+      "word": "in",
+      "start": 51.351,
+      "end": 51.411,
+      "score": 0.75
+    },
+    {
+      "word": "Egypt,",
+      "start": 51.511,
+      "end": 51.771,
+      "score": 0.868
+    },
+    {
+      "word": "Ibn",
+      "start": 51.911,
+      "end": 52.112,
+      "score": 0.75
+    },
+    {
+      "word": "Al-Haitham",
+      "start": 52.152,
+      "end": 52.592,
+      "score": 0.75
+    },
+    {
+      "word": "transformed",
+      "start": 52.652,
+      "end": 53.072,
+      "score": 0.907
+    },
+    {
+      "word": "optics,",
+      "start": 53.132,
+      "end": 53.433,
+      "score": 0.99
+    },
+    {
+      "word": "helping",
+      "start": 53.753,
+      "end": 53.973,
+      "score": 0.886
+    },
+    {
+      "word": "lay",
+      "start": 54.013,
+      "end": 54.113,
+      "score": 0.935
+    },
+    {
+      "word": "the",
+      "start": 54.153,
+      "end": 54.213,
+      "score": 0.977
+    },
+    {
+      "word": "foundations",
+      "start": 54.233,
+      "end": 54.714,
+      "score": 0.825
+    },
+    {
+      "word": "for",
+      "start": 54.774,
+      "end": 54.854,
+      "score": 0.949
+    },
+    {
+      "word": "cameras.",
+      "start": 54.874,
+      "end": 55.194,
+      "score": 0.893
+    },
+    {
+      "word": "British",
+      "start": 55.958,
+      "end": 56.198,
+      "score": 0.85
+    },
+    {
+      "word": "engineer",
+      "start": 56.278,
+      "end": 56.578,
+      "score": 0.914
+    },
+    {
+      "word": "Robert",
+      "start": 56.638,
+      "end": 56.818,
+      "score": 0.922
+    },
+    {
+      "word": "Silver",
+      "start": 56.858,
+      "end": 57.118,
+      "score": 0.818
+    },
+    {
+      "word": "pioneered",
+      "start": 57.339,
+      "end": 57.759,
+      "score": 0.816
+    },
+    {
+      "word": "desalination",
+      "start": 57.859,
+      "end": 58.399,
+      "score": 0.838
+    },
+    {
+      "word": "technology",
+      "start": 58.419,
+      "end": 58.859,
+      "score": 0.885
+    },
+    {
+      "word": "deployed",
+      "start": 58.919,
+      "end": 59.259,
+      "score": 0.919
+    },
+    {
+      "word": "in",
+      "start": 59.279,
+      "end": 59.339,
+      "score": 0.862
+    },
+    {
+      "word": "Kuwait,",
+      "start": 59.359,
+      "end": 59.66,
+      "score": 0.686
+    },
+    {
+      "word": "turning",
+      "start": 59.96,
+      "end": 60.18,
+      "score": 0.922
+    },
+    {
+      "word": "seawater",
+      "start": 60.24,
+      "end": 60.64,
+      "score": 0.822
+    },
+    {
+      "word": "into",
+      "start": 60.74,
+      "end": 60.88,
+      "score": 0.936
+    },
+    {
+      "word": "drinking",
+      "start": 60.92,
+      "end": 61.16,
+      "score": 0.858
+    },
+    {
+      "word": "water.",
+      "start": 61.18,
+      "end": 61.4,
+      "score": 0.847
+    },
+    {
+      "word": "In",
+      "start": 62.021,
+      "end": 62.081,
+      "score": 0.768
+    },
+    {
+      "word": "Italy,",
+      "start": 62.121,
+      "end": 62.401,
+      "score": 0.771
+    },
+    {
+      "word": "Enrico",
+      "start": 62.641,
+      "end": 62.981,
+      "score": 0.64
+    },
+    {
+      "word": "Fermi",
+      "start": 63.021,
+      "end": 63.321,
+      "score": 0.838
+    },
+    {
+      "word": "helped",
+      "start": 63.381,
+      "end": 63.581,
+      "score": 0.703
+    },
+    {
+      "word": "develop",
+      "start": 63.641,
+      "end": 63.901,
+      "score": 0.757
+    },
+    {
+      "word": "the",
+      "start": 63.921,
+      "end": 64.001,
+      "score": 0.836
+    },
+    {
+      "word": "first",
+      "start": 64.041,
+      "end": 64.261,
+      "score": 0.744
+    },
+    {
+      "word": "nuclear",
+      "start": 64.342,
+      "end": 64.622,
+      "score": 0.728
+    },
+    {
+      "word": "reactor,",
+      "start": 64.642,
+      "end": 64.982,
+      "score": 0.961
+    },
+    {
+      "word": "alongside",
+      "start": 65.322,
+      "end": 65.722,
+      "score": 0.897
+    },
+    {
+      "word": "scientists",
+      "start": 65.762,
+      "end": 66.202,
+      "score": 0.863
+    },
+    {
+      "word": "including",
+      "start": 66.282,
+      "end": 66.622,
+      "score": 0.882
+    },
+    {
+      "word": "Canada's",
+      "start": 66.682,
+      "end": 67.023,
+      "score": 0.824
+    },
+    {
+      "word": "Walter",
+      "start": 67.103,
+      "end": 67.383,
+      "score": 0.864
+    },
+    {
+      "word": "Zinn.",
+      "start": 67.403,
+      "end": 67.563,
+      "score": 0.697
+    },
+    {
+      "word": "Born",
+      "start": 68.423,
+      "end": 68.623,
+      "score": 0.95
+    },
+    {
+      "word": "in",
+      "start": 68.643,
+      "end": 68.703,
+      "score": 0.8
+    },
+    {
+      "word": "today's",
+      "start": 68.723,
+      "end": 68.983,
+      "score": 0.887
+    },
+    {
+      "word": "Croatia,",
+      "start": 69.023,
+      "end": 69.404,
+      "score": 0.833
+    },
+    {
+      "word": "Nikola",
+      "start": 69.704,
+      "end": 69.964,
+      "score": 0.69
+    },
+    {
+      "word": "Tesla",
+      "start": 69.984,
+      "end": 70.284,
+      "score": 0.728
+    },
+    {
+      "word": "pioneered",
+      "start": 70.424,
+      "end": 70.844,
+      "score": 0.845
+    },
+    {
+      "word": "alternating",
+      "start": 70.924,
+      "end": 71.324,
+      "score": 0.864
+    },
+    {
+      "word": "current",
+      "start": 71.344,
+      "end": 71.565,
+      "score": 0.951
+    },
+    {
+      "word": "systems",
+      "start": 71.585,
+      "end": 71.885,
+      "score": 0.854
+    },
+    {
+      "word": "that",
+      "start": 71.925,
+      "end": 72.025,
+      "score": 0.878
+    },
+    {
+      "word": "power",
+      "start": 72.065,
+      "end": 72.325,
+      "score": 0.943
+    },
+    {
+      "word": "our",
+      "start": 72.365,
+      "end": 72.465,
+      "score": 0.796
+    },
+    {
+      "word": "cities.",
+      "start": 72.485,
+      "end": 72.725,
+      "score": 0.816
+    },
+    {
+      "word": "In",
+      "start": 73.445,
+      "end": 73.505,
+      "score": 0.801
+    },
+    {
+      "word": "Germany,",
+      "start": 73.525,
+      "end": 73.845,
+      "score": 0.893
+    },
+    {
+      "word": "Otto",
+      "start": 74.106,
+      "end": 74.346,
+      "score": 0.912
+    },
+    {
+      "word": "and",
+      "start": 74.406,
+      "end": 74.486,
+      "score": 0.833
+    },
+    {
+      "word": "Diesel",
+      "start": 74.506,
+      "end": 74.786,
+      "score": 0.61
+    },
+    {
+      "word": "developed",
+      "start": 74.806,
+      "end": 75.086,
+      "score": 0.765
+    },
+    {
+      "word": "engines",
+      "start": 75.146,
+      "end": 75.406,
+      "score": 0.911
+    },
+    {
+      "word": "that",
+      "start": 75.446,
+      "end": 75.546,
+      "score": 1.0
+    },
+    {
+      "word": "power",
+      "start": 75.606,
+      "end": 75.826,
+      "score": 0.992
+    },
+    {
+      "word": "cars",
+      "start": 75.846,
+      "end": 76.086,
+      "score": 0.826
+    },
+    {
+      "word": "and",
+      "start": 76.146,
+      "end": 76.226,
+      "score": 0.834
+    },
+    {
+      "word": "trucks.",
+      "start": 76.246,
+      "end": 76.507,
+      "score": 0.933
+    },
+    {
+      "word": "Haber",
+      "start": 77.207,
+      "end": 77.447,
+      "score": 0.849
+    },
+    {
+      "word": "and",
+      "start": 77.487,
+      "end": 77.567,
+      "score": 0.834
+    },
+    {
+      "word": "Bosch",
+      "start": 77.627,
+      "end": 77.867,
+      "score": 0.768
+    },
+    {
+      "word": "made",
+      "start": 77.927,
+      "end": 78.067,
+      "score": 0.852
+    },
+    {
+      "word": "fertilizer",
+      "start": 78.107,
+      "end": 78.487,
+      "score": 0.728
+    },
+    {
+      "word": "production",
+      "start": 78.507,
+      "end": 78.808,
+      "score": 0.95
+    },
+    {
+      "word": "possible",
+      "start": 78.848,
+      "end": 79.148,
+      "score": 0.898
+    },
+    {
+      "word": "on",
+      "start": 79.308,
+      "end": 79.368,
+      "score": 0.749
+    },
+    {
+      "word": "an",
+      "start": 79.388,
+      "end": 79.428,
+      "score": 0.99
+    },
+    {
+      "word": "industrial",
+      "start": 79.468,
+      "end": 79.848,
+      "score": 0.923
+    },
+    {
+      "word": "scale.",
+      "start": 79.888,
+      "end": 80.108,
+      "score": 0.834
+    },
+    {
+      "word": "Wilhelm",
+      "start": 80.928,
+      "end": 81.289,
+      "score": 0.599
+    },
+    {
+      "word": "Runken",
+      "start": 81.329,
+      "end": 81.609,
+      "score": 0.831
+    },
+    {
+      "word": "discovered",
+      "start": 81.849,
+      "end": 82.169,
+      "score": 0.838
+    },
+    {
+      "word": "X-rays,",
+      "start": 82.269,
+      "end": 82.589,
+      "score": 0.908
+    },
+    {
+      "word": "allowing",
+      "start": 82.929,
+      "end": 83.169,
+      "score": 0.933
+    },
+    {
+      "word": "doctors",
+      "start": 83.189,
+      "end": 83.49,
+      "score": 0.781
+    },
+    {
+      "word": "to",
+      "start": 83.53,
+      "end": 83.61,
+      "score": 0.802
+    },
+    {
+      "word": "see",
+      "start": 83.65,
+      "end": 83.81,
+      "score": 0.98
+    },
+    {
+      "word": "inside",
+      "start": 83.91,
+      "end": 84.21,
+      "score": 0.884
+    },
+    {
+      "word": "our",
+      "start": 84.25,
+      "end": 84.31,
+      "score": 1.0
+    },
+    {
+      "word": "bodies",
+      "start": 84.33,
+      "end": 84.53,
+      "score": 0.687
+    },
+    {
+      "word": "Hans",
+      "start": 85.086,
+      "end": 85.266,
+      "score": 0.839
+    },
+    {
+      "word": "von",
+      "start": 85.286,
+      "end": 85.406,
+      "score": 0.717
+    },
+    {
+      "word": "Ohain",
+      "start": 85.486,
+      "end": 85.747,
+      "score": 0.618
+    },
+    {
+      "word": "and",
+      "start": 85.867,
+      "end": 85.947,
+      "score": 0.834
+    },
+    {
+      "word": "Britons",
+      "start": 85.987,
+      "end": 86.247,
+      "score": 0.817
+    },
+    {
+      "word": "Frank",
+      "start": 86.287,
+      "end": 86.467,
+      "score": 0.843
+    },
+    {
+      "word": "Whittle",
+      "start": 86.507,
+      "end": 86.727,
+      "score": 0.834
+    },
+    {
+      "word": "independently",
+      "start": 86.988,
+      "end": 87.468,
+      "score": 0.898
+    },
+    {
+      "word": "developed",
+      "start": 87.508,
+      "end": 87.808,
+      "score": 0.851
+    },
+    {
+      "word": "jet",
+      "start": 87.868,
+      "end": 88.048,
+      "score": 0.85
+    },
+    {
+      "word": "engines.",
+      "start": 88.089,
+      "end": 88.329,
+      "score": 0.84
+    },
+    {
+      "word": "In",
+      "start": 88.989,
+      "end": 89.049,
+      "score": 0.96
+    },
+    {
+      "word": "France,",
+      "start": 89.089,
+      "end": 89.37,
+      "score": 0.84
+    },
+    {
+      "word": "Joseph",
+      "start": 89.57,
+      "end": 89.83,
+      "score": 0.884
+    },
+    {
+      "word": "Monnier",
+      "start": 89.85,
+      "end": 90.15,
+      "score": 0.757
+    },
+    {
+      "word": "pioneered",
+      "start": 90.21,
+      "end": 90.611,
+      "score": 0.692
+    },
+    {
+      "word": "reinforced",
+      "start": 90.651,
+      "end": 91.051,
+      "score": 0.839
+    },
+    {
+      "word": "concrete,",
+      "start": 91.091,
+      "end": 91.411,
+      "score": 0.867
+    },
+    {
+      "word": "used",
+      "start": 91.852,
+      "end": 91.992,
+      "score": 0.885
+    },
+    {
+      "word": "in",
+      "start": 92.012,
+      "end": 92.072,
+      "score": 0.906
+    },
+    {
+      "word": "buildings",
+      "start": 92.112,
+      "end": 92.452,
+      "score": 0.726
+    },
+    {
+      "word": "and",
+      "start": 92.532,
+      "end": 92.612,
+      "score": 0.834
+    },
+    {
+      "word": "bridges.",
+      "start": 92.632,
+      "end": 92.892,
+      "score": 0.798
+    },
+    {
+      "word": "Britons",
+      "start": 93.473,
+      "end": 93.753,
+      "score": 0.779
+    },
+    {
+      "word": "James",
+      "start": 93.773,
+      "end": 93.993,
+      "score": 0.739
+    },
+    {
+      "word": "Watt",
+      "start": 94.033,
+      "end": 94.194,
+      "score": 0.66
+    },
+    {
+      "word": "improved",
+      "start": 94.234,
+      "end": 94.514,
+      "score": 0.85
+    },
+    {
+      "word": "steam",
+      "start": 94.534,
+      "end": 94.714,
+      "score": 0.799
+    },
+    {
+      "word": "engines,",
+      "start": 94.754,
+      "end": 94.994,
+      "score": 0.931
+    },
+    {
+      "word": "transforming",
+      "start": 95.134,
+      "end": 95.555,
+      "score": 0.887
+    },
+    {
+      "word": "factories.",
+      "start": 95.595,
+      "end": 95.935,
+      "score": 0.891
+    },
+    {
+      "word": "Brahma",
+      "start": 96.716,
+      "end": 96.996,
+      "score": 0.785
+    },
+    {
+      "word": "and",
+      "start": 97.056,
+      "end": 97.156,
+      "score": 0.688
+    },
+    {
+      "word": "Armstrong",
+      "start": 97.216,
+      "end": 97.576,
+      "score": 0.865
+    },
+    {
+      "word": "pioneered",
+      "start": 97.656,
+      "end": 97.957,
+      "score": 0.723
+    },
+    {
+      "word": "hydraulics,",
+      "start": 97.977,
+      "end": 98.357,
+      "score": 0.869
+    },
+    {
+      "word": "giving",
+      "start": 98.757,
+      "end": 98.937,
+      "score": 0.831
+    },
+    {
+      "word": "enormous",
+      "start": 98.957,
+      "end": 99.278,
+      "score": 0.879
+    },
+    {
+      "word": "strength",
+      "start": 99.298,
+      "end": 99.558,
+      "score": 0.746
+    },
+    {
+      "word": "to",
+      "start": 99.618,
+      "end": 99.698,
+      "score": 0.752
+    },
+    {
+      "word": "cranes",
+      "start": 99.738,
+      "end": 100.018,
+      "score": 0.729
+    },
+    {
+      "word": "and",
+      "start": 100.058,
+      "end": 100.138,
+      "score": 0.834
+    },
+    {
+      "word": "excavators.",
+      "start": 100.198,
+      "end": 100.659,
+      "score": 0.949
+    },
+    {
+      "word": "Henry",
+      "start": 101.459,
+      "end": 101.62,
+      "score": 0.858
+    },
+    {
+      "word": "Bessemer",
+      "start": 101.66,
+      "end": 101.96,
+      "score": 0.772
+    },
+    {
+      "word": "made",
+      "start": 102.04,
+      "end": 102.18,
+      "score": 0.88
+    },
+    {
+      "word": "steel",
+      "start": 102.26,
+      "end": 102.56,
+      "score": 0.817
+    },
+    {
+      "word": "cheaper.",
+      "start": 102.62,
+      "end": 102.881,
+      "score": 0.919
+    },
+    {
+      "word": "Michael",
+      "start": 103.381,
+      "end": 103.581,
+      "score": 0.926
+    },
+    {
+      "word": "Faraday",
+      "start": 103.621,
+      "end": 103.922,
+      "score": 0.845
+    },
+    {
+      "word": "discovered",
+      "start": 103.962,
+      "end": 104.282,
+      "score": 0.896
+    },
+    {
+      "word": "how",
+      "start": 104.362,
+      "end": 104.462,
+      "score": 0.97
+    },
+    {
+      "word": "to",
+      "start": 104.482,
+      "end": 104.542,
+      "score": 0.768
+    },
+    {
+      "word": "generate",
+      "start": 104.602,
+      "end": 104.882,
+      "score": 0.821
+    },
+    {
+      "word": "electricity.",
+      "start": 104.922,
+      "end": 105.363,
+      "score": 0.937
+    },
+    {
+      "word": "Joseph",
+      "start": 105.863,
+      "end": 106.163,
+      "score": 0.95
+    },
+    {
+      "word": "Bazalgette",
+      "start": 106.203,
+      "end": 106.684,
+      "score": 0.848
+    },
+    {
+      "word": "built",
+      "start": 106.904,
+      "end": 107.084,
+      "score": 0.84
+    },
+    {
+      "word": "modern",
+      "start": 107.124,
+      "end": 107.344,
+      "score": 0.904
+    },
+    {
+      "word": "sewers,",
+      "start": 107.384,
+      "end": 107.645,
+      "score": 0.921
+    },
+    {
+      "word": "making",
+      "start": 107.845,
+      "end": 108.045,
+      "score": 0.917
+    },
+    {
+      "word": "cities",
+      "start": 108.085,
+      "end": 108.325,
+      "score": 0.776
+    },
+    {
+      "word": "healthier.",
+      "start": 108.385,
+      "end": 108.705,
+      "score": 0.894
+    },
+    {
+      "word": "Some",
+      "start": 109.426,
+      "end": 109.526,
+      "score": 0.876
+    },
+    {
+      "word": "of",
+      "start": 109.566,
+      "end": 109.606,
+      "score": 1.0
+    },
+    {
+      "word": "the",
+      "start": 109.626,
+      "end": 109.706,
+      "score": 0.806
+    },
+    {
+      "word": "ideas",
+      "start": 109.746,
+      "end": 110.047,
+      "score": 0.838
+    },
+    {
+      "word": "that",
+      "start": 110.087,
+      "end": 110.207,
+      "score": 0.882
+    },
+    {
+      "word": "changed",
+      "start": 110.227,
+      "end": 110.507,
+      "score": 0.785
+    },
+    {
+      "word": "everyday",
+      "start": 110.567,
+      "end": 110.827,
+      "score": 0.767
+    },
+    {
+      "word": "life",
+      "start": 110.867,
+      "end": 111.047,
+      "score": 0.872
+    },
+    {
+      "word": "are",
+      "start": 111.248,
+      "end": 111.308,
+      "score": 0.816
+    },
+    {
+      "word": "the",
+      "start": 111.328,
+      "end": 111.408,
+      "score": 0.829
+    },
+    {
+      "word": "ones",
+      "start": 111.468,
+      "end": 111.608,
+      "score": 0.78
+    },
+    {
+      "word": "we",
+      "start": 111.648,
+      "end": 111.748,
+      "score": 0.833
+    },
+    {
+      "word": "rarely",
+      "start": 111.788,
+      "end": 112.008,
+      "score": 0.863
+    },
+    {
+      "word": "see.",
+      "start": 112.048,
+      "end": 112.228,
+      "score": 0.816
+    },
+    {
+      "word": "Edward",
+      "start": 112.769,
+      "end": 112.949,
+      "score": 0.954
+    },
+    {
+      "word": "Jenner",
+      "start": 112.989,
+      "end": 113.249,
+      "score": 0.555
+    },
+    {
+      "word": "pioneered",
+      "start": 113.329,
+      "end": 113.71,
+      "score": 0.865
+    },
+    {
+      "word": "vaccination.",
+      "start": 113.75,
+      "end": 114.21,
+      "score": 0.985
+    },
+    {
+      "word": "Alexander",
+      "start": 114.698,
+      "end": 115.078,
+      "score": 0.87
+    },
+    {
+      "word": "Fleming",
+      "start": 115.118,
+      "end": 115.379,
+      "score": 0.872
+    },
+    {
+      "word": "discovered",
+      "start": 115.419,
+      "end": 115.759,
+      "score": 0.817
+    },
+    {
+      "word": "penicillin,",
+      "start": 115.799,
+      "end": 116.219,
+      "score": 0.834
+    },
+    {
+      "word": "later",
+      "start": 116.52,
+      "end": 116.74,
+      "score": 0.797
+    },
+    {
+      "word": "developed",
+      "start": 116.76,
+      "end": 117.04,
+      "score": 0.921
+    },
+    {
+      "word": "into",
+      "start": 117.06,
+      "end": 117.2,
+      "score": 0.879
+    },
+    {
+      "word": "medicine",
+      "start": 117.26,
+      "end": 117.561,
+      "score": 0.955
+    },
+    {
+      "word": "by",
+      "start": 117.601,
+      "end": 117.721,
+      "score": 0.701
+    },
+    {
+      "word": "other",
+      "start": 117.781,
+      "end": 117.921,
+      "score": 0.903
+    },
+    {
+      "word": "scientists.",
+      "start": 117.941,
+      "end": 118.321,
+      "score": 0.884
+    },
+    {
+      "word": "Chinese-born",
+      "start": 119.282,
+      "end": 119.863,
+      "score": 0.787
+    },
+    {
+      "word": "Charles",
+      "start": 119.923,
+      "end": 120.223,
+      "score": 0.802
+    },
+    {
+      "word": "Cao",
+      "start": 120.243,
+      "end": 120.503,
+      "score": 0.59
+    },
+    {
+      "word": "pioneered",
+      "start": 120.844,
+      "end": 121.224,
+      "score": 0.871
+    },
+    {
+      "word": "fibre",
+      "start": 121.304,
+      "end": 121.544,
+      "score": 0.858
+    },
+    {
+      "word": "optic",
+      "start": 121.604,
+      "end": 121.824,
+      "score": 0.881
+    },
+    {
+      "word": "communication.",
+      "start": 121.844,
+      "end": 122.365,
+      "score": 0.877
+    },
+    {
+      "word": "Britain's",
+      "start": 122.885,
+      "end": 123.206,
+      "score": 0.74
+    },
+    {
+      "word": "Tim",
+      "start": 123.306,
+      "end": 123.506,
+      "score": 0.963
+    },
+    {
+      "word": "Berners-Lee",
+      "start": 123.526,
+      "end": 124.066,
+      "score": 0.784
+    },
+    {
+      "word": "invented",
+      "start": 124.227,
+      "end": 124.567,
+      "score": 0.875
+    },
+    {
+      "word": "the",
+      "start": 124.607,
+      "end": 124.667,
+      "score": 0.999
+    },
+    {
+      "word": "World",
+      "start": 124.707,
+      "end": 124.887,
+      "score": 0.898
+    },
+    {
+      "word": "Wide",
+      "start": 124.927,
+      "end": 125.107,
+      "score": 0.938
+    },
+    {
+      "word": "Web.",
+      "start": 125.127,
+      "end": 125.328,
+      "score": 0.907
+    },
+    {
+      "word": "In",
+      "start": 125.968,
+      "end": 126.028,
+      "score": 0.861
+    },
+    {
+      "word": "Canada,",
+      "start": 126.068,
+      "end": 126.409,
+      "score": 0.919
+    },
+    {
+      "word": "Frederick",
+      "start": 126.549,
+      "end": 126.849,
+      "score": 0.692
+    },
+    {
+      "word": "Banting",
+      "start": 126.889,
+      "end": 127.209,
+      "score": 0.881
+    },
+    {
+      "word": "and",
+      "start": 127.249,
+      "end": 127.309,
+      "score": 1.0
+    },
+    {
+      "word": "his",
+      "start": 127.349,
+      "end": 127.429,
+      "score": 0.833
+    },
+    {
+      "word": "team",
+      "start": 127.45,
+      "end": 127.65,
+      "score": 0.998
+    },
+    {
+      "word": "discovered",
+      "start": 127.69,
+      "end": 128.05,
+      "score": 0.84
+    },
+    {
+      "word": "insulin",
+      "start": 128.15,
+      "end": 128.43,
+      "score": 0.701
+    },
+    {
+      "word": "treatment,",
+      "start": 128.45,
+      "end": 128.751,
+      "score": 0.908
+    },
+    {
+      "word": "saving",
+      "start": 129.111,
+      "end": 129.371,
+      "score": 0.786
+    },
+    {
+      "word": "countless",
+      "start": 129.471,
+      "end": 129.812,
+      "score": 0.883
+    },
+    {
+      "word": "lives.",
+      "start": 129.852,
+      "end": 130.132,
+      "score": 0.968
+    },
+    {
+      "word": "Scottish-born",
+      "start": 130.853,
+      "end": 131.353,
+      "score": 0.82
+    },
+    {
+      "word": "Alexander",
+      "start": 131.433,
+      "end": 131.813,
+      "score": 0.869
+    },
+    {
+      "word": "Graham",
+      "start": 131.853,
+      "end": 132.094,
+      "score": 0.822
+    },
+    {
+      "word": "Bell",
+      "start": 132.114,
+      "end": 132.354,
+      "score": 0.92
+    },
+    {
+      "word": "helped",
+      "start": 132.674,
+      "end": 132.894,
+      "score": 0.839
+    },
+    {
+      "word": "develop",
+      "start": 132.974,
+      "end": 133.215,
+      "score": 0.856
+    },
+    {
+      "word": "the",
+      "start": 133.235,
+      "end": 133.315,
+      "score": 0.833
+    },
+    {
+      "word": "telephone,",
+      "start": 133.335,
+      "end": 133.675,
+      "score": 0.856
+    },
+    {
+      "word": "connecting",
+      "start": 133.975,
+      "end": 134.256,
+      "score": 0.894
+    },
+    {
+      "word": "people",
+      "start": 134.296,
+      "end": 134.496,
+      "score": 0.897
+    },
+    {
+      "word": "across",
+      "start": 134.536,
+      "end": 134.796,
+      "score": 0.806
+    },
+    {
+      "word": "continents.",
+      "start": 134.836,
+      "end": 135.196,
+      "score": 0.89
+    },
+    {
+      "word": "In",
+      "start": 135.917,
+      "end": 135.977,
+      "score": 0.773
+    },
+    {
+      "word": "America,",
+      "start": 135.997,
+      "end": 136.337,
+      "score": 0.909
+    },
+    {
+      "word": "Elisha",
+      "start": 136.638,
+      "end": 136.998,
+      "score": 0.877
+    },
+    {
+      "word": "Otis",
+      "start": 137.078,
+      "end": 137.378,
+      "score": 0.81
+    },
+    {
+      "word": "developed",
+      "start": 137.418,
+      "end": 137.759,
+      "score": 0.71
+    },
+    {
+      "word": "the",
+      "start": 137.819,
+      "end": 137.919,
+      "score": 0.741
+    },
+    {
+      "word": "safety",
+      "start": 137.939,
+      "end": 138.219,
+      "score": 0.835
+    },
+    {
+      "word": "elevator.",
+      "start": 138.259,
+      "end": 138.6,
+      "score": 0.916
+    },
+    {
+      "word": "Willis",
+      "start": 139.16,
+      "end": 139.42,
+      "score": 0.876
+    },
+    {
+      "word": "Carrier",
+      "start": 139.44,
+      "end": 139.761,
+      "score": 0.935
+    },
+    {
+      "word": "pioneered",
+      "start": 139.961,
+      "end": 140.421,
+      "score": 0.843
+    },
+    {
+      "word": "modern",
+      "start": 140.461,
+      "end": 140.701,
+      "score": 0.767
+    },
+    {
+      "word": "air",
+      "start": 140.802,
+      "end": 140.882,
+      "score": 0.889
+    },
+    {
+      "word": "conditioning.",
+      "start": 140.922,
+      "end": 141.282,
+      "score": 0.922
+    },
+    {
+      "word": "and",
+      "start": 141.846,
+      "end": 141.926,
+      "score": 0.86
+    },
+    {
+      "word": "the",
+      "start": 141.946,
+      "end": 142.006,
+      "score": 0.995
+    },
+    {
+      "word": "Wright",
+      "start": 142.026,
+      "end": 142.187,
+      "score": 0.783
+    },
+    {
+      "word": "brothers",
+      "start": 142.207,
+      "end": 142.467,
+      "score": 0.891
+    },
+    {
+      "word": "achieved",
+      "start": 142.587,
+      "end": 142.868,
+      "score": 0.831
+    },
+    {
+      "word": "powered",
+      "start": 142.908,
+      "end": 143.168,
+      "score": 0.787
+    },
+    {
+      "word": "flight,",
+      "start": 143.208,
+      "end": 143.449,
+      "score": 0.912
+    },
+    {
+      "word": "allowing",
+      "start": 143.849,
+      "end": 144.11,
+      "score": 0.959
+    },
+    {
+      "word": "humanity",
+      "start": 144.15,
+      "end": 144.551,
+      "score": 0.863
+    },
+    {
+      "word": "to",
+      "start": 144.651,
+      "end": 144.731,
+      "score": 0.75
+    },
+    {
+      "word": "conquer",
+      "start": 144.771,
+      "end": 145.011,
+      "score": 0.754
+    },
+    {
+      "word": "the",
+      "start": 145.052,
+      "end": 145.112,
+      "score": 0.999
+    },
+    {
+      "word": "skies.",
+      "start": 145.152,
+      "end": 145.452,
+      "score": 0.943
+    },
+    {
+      "word": "In",
+      "start": 146.093,
+      "end": 146.133,
+      "score": 1.0
+    },
+    {
+      "word": "a",
+      "start": 146.173,
+      "end": 146.193,
+      "score": 0.985
+    },
+    {
+      "word": "little",
+      "start": 146.213,
+      "end": 146.394,
+      "score": 0.835
+    },
+    {
+      "word": "over",
+      "start": 146.474,
+      "end": 146.614,
+      "score": 0.91
+    },
+    {
+      "word": "a",
+      "start": 146.654,
+      "end": 146.674,
+      "score": 0.999
+    },
+    {
+      "word": "century,",
+      "start": 146.714,
+      "end": 147.035,
+      "score": 0.98
+    },
+    {
+      "word": "flight",
+      "start": 147.255,
+      "end": 147.476,
+      "score": 0.866
+    },
+    {
+      "word": "went",
+      "start": 147.516,
+      "end": 147.656,
+      "score": 0.867
+    },
+    {
+      "word": "from",
+      "start": 147.696,
+      "end": 147.796,
+      "score": 0.883
+    },
+    {
+      "word": "an",
+      "start": 147.816,
+      "end": 147.856,
+      "score": 0.997
+    },
+    {
+      "word": "experiment",
+      "start": 147.896,
+      "end": 148.357,
+      "score": 0.786
+    },
+    {
+      "word": "to",
+      "start": 148.638,
+      "end": 148.738,
+      "score": 0.843
+    },
+    {
+      "word": "a",
+      "start": 148.778,
+      "end": 148.798,
+      "score": 0.996
+    },
+    {
+      "word": "way",
+      "start": 148.838,
+      "end": 148.998,
+      "score": 0.932
+    },
+    {
+      "word": "to",
+      "start": 149.038,
+      "end": 149.098,
+      "score": 1.0
+    },
+    {
+      "word": "cross",
+      "start": 149.138,
+      "end": 149.339,
+      "score": 0.82
+    },
+    {
+      "word": "oceans.",
+      "start": 149.459,
+      "end": 149.74,
+      "score": 0.928
+    },
+    {
+      "word": "Look",
+      "start": 150.16,
+      "end": 150.28,
+      "score": 0.875
+    },
+    {
+      "word": "around",
+      "start": 150.321,
+      "end": 150.501,
+      "score": 0.962
+    },
+    {
+      "word": "you.",
+      "start": 150.541,
+      "end": 150.641,
+      "score": 0.992
+    },
+    {
+      "word": "Almost",
+      "start": 151.122,
+      "end": 151.362,
+      "score": 0.815
+    },
+    {
+      "word": "everything",
+      "start": 151.442,
+      "end": 151.723,
+      "score": 0.839
+    },
+    {
+      "word": "you",
+      "start": 151.743,
+      "end": 151.863,
+      "score": 0.909
+    },
+    {
+      "word": "use",
+      "start": 151.943,
+      "end": 152.063,
+      "score": 0.856
+    },
+    {
+      "word": "has",
+      "start": 152.084,
+      "end": 152.144,
+      "score": 0.334
+    },
+    {
+      "word": "began",
+      "start": 152.184,
+      "end": 152.364,
+      "score": 0.906
+    },
+    {
+      "word": "with",
+      "start": 152.404,
+      "end": 152.504,
+      "score": 0.875
+    },
+    {
+      "word": "someone's",
+      "start": 152.524,
+      "end": 152.785,
+      "score": 0.89
+    },
+    {
+      "word": "curiosity.",
+      "start": 152.825,
+      "end": 153.306,
+      "score": 0.882
+    },
+    {
+      "word": "Who",
+      "start": 153.766,
+      "end": 153.847,
+      "score": 0.969
+    },
+    {
+      "word": "knows?",
+      "start": 153.887,
+      "end": 154.107,
+      "score": 0.85
+    },
+    {
+      "word": "The",
+      "start": 154.508,
+      "end": 154.588,
+      "score": 0.841
+    },
+    {
+      "word": "next",
+      "start": 154.608,
+      "end": 154.788,
+      "score": 0.806
+    },
+    {
+      "word": "great",
+      "start": 154.848,
+      "end": 155.009,
+      "score": 0.849
+    },
+    {
+      "word": "inventor",
+      "start": 155.029,
+      "end": 155.349,
+      "score": 0.823
+    },
+    {
+      "word": "could",
+      "start": 155.389,
+      "end": 155.509,
+      "score": 0.9
+    },
+    {
+      "word": "be",
+      "start": 155.529,
+      "end": 155.61,
+      "score": 0.706
+    },
+    {
+      "word": "you.",
+      "start": 155.65,
+      "end": 155.81,
+      "score": 0.988
+    }
+  ],
+  "recognized_segments": [
+    {
+      "start": 0.054,
+      "end": 4.938,
+      "text": " What if you woke up tomorrow with no electricity, no cars, no internet, and no refrigerators?",
+      "words": [
+        {
+          "word": "What",
+          "start": 0.054,
+          "end": 0.174,
+          "score": 0.877
+        },
+        {
+          "word": "if",
+          "start": 0.194,
+          "end": 0.254,
+          "score": 0.939
+        },
+        {
+          "word": "you",
+          "start": 0.274,
+          "end": 0.354,
+          "score": 0.992
+        },
+        {
+          "word": "woke",
+          "start": 0.394,
+          "end": 0.534,
+          "score": 0.88
+        },
+        {
+          "word": "up",
+          "start": 0.574,
+          "end": 0.655,
+          "score": 0.788
+        },
+        {
+          "word": "tomorrow",
+          "start": 0.675,
+          "end": 0.995,
+          "score": 0.91
+        },
+        {
+          "word": "with",
+          "start": 1.035,
+          "end": 1.175,
+          "score": 0.84
+        },
+        {
+          "word": "no",
+          "start": 1.255,
+          "end": 1.355,
+          "score": 0.964
+        },
+        {
+          "word": "electricity,",
+          "start": 1.375,
+          "end": 1.856,
+          "score": 0.842
+        },
+        {
+          "word": "no",
+          "start": 2.216,
+          "end": 2.336,
+          "score": 0.764
+        },
+        {
+          "word": "cars,",
+          "start": 2.376,
+          "end": 2.676,
+          "score": 0.824
+        },
+        {
+          "word": "no",
+          "start": 3.037,
+          "end": 3.137,
+          "score": 0.985
+        },
+        {
+          "word": "internet,",
+          "start": 3.177,
+          "end": 3.557,
+          "score": 0.825
+        },
+        {
+          "word": "and",
+          "start": 4.017,
+          "end": 4.117,
+          "score": 0.689
+        },
+        {
+          "word": "no",
+          "start": 4.177,
+          "end": 4.318,
+          "score": 0.859
+        },
+        {
+          "word": "refrigerators?",
+          "start": 4.378,
+          "end": 4.938,
+          "score": 0.937
+        }
+      ],
+      "avg_logprob": -0.07110925236095984
+    },
+    {
+      "start": 5.378,
+      "end": 8.501,
+      "text": "Let's travel around the world and meet the brilliant minds who changed our lives.",
+      "words": [
+        {
+          "word": "Let's",
+          "start": 5.378,
+          "end": 5.579,
+          "score": 0.81
+        },
+        {
+          "word": "travel",
+          "start": 5.619,
+          "end": 5.859,
+          "score": 0.82
+        },
+        {
+          "word": "around",
+          "start": 5.879,
+          "end": 6.079,
+          "score": 0.82
+        },
+        {
+          "word": "the",
+          "start": 6.099,
+          "end": 6.159,
+          "score": 0.999
+        },
+        {
+          "word": "world",
+          "start": 6.179,
+          "end": 6.399,
+          "score": 0.634
+        },
+        {
+          "word": "and",
+          "start": 6.64,
+          "end": 6.72,
+          "score": 0.844
+        },
+        {
+          "word": "meet",
+          "start": 6.74,
+          "end": 6.88,
+          "score": 0.874
+        },
+        {
+          "word": "the",
+          "start": 6.9,
+          "end": 6.98,
+          "score": 0.825
+        },
+        {
+          "word": "brilliant",
+          "start": 7.02,
+          "end": 7.3,
+          "score": 0.925
+        },
+        {
+          "word": "minds",
+          "start": 7.34,
+          "end": 7.62,
+          "score": 0.872
+        },
+        {
+          "word": "who",
+          "start": 7.68,
+          "end": 7.78,
+          "score": 0.99
+        },
+        {
+          "word": "changed",
+          "start": 7.821,
+          "end": 8.081,
+          "score": 0.832
+        },
+        {
+          "word": "our",
+          "start": 8.121,
+          "end": 8.201,
+          "score": 0.911
+        },
+        {
+          "word": "lives.",
+          "start": 8.241,
+          "end": 8.501,
+          "score": 0.91
+        }
+      ],
+      "avg_logprob": -0.07110925236095984
+    },
+    {
+      "start": 9.082,
+      "end": 13.445,
+      "text": "Keep an eye on the map as we head west and see how ideas connect across oceans and centuries.",
+      "words": [
+        {
+          "word": "Keep",
+          "start": 9.082,
+          "end": 9.222,
+          "score": 0.876
+        },
+        {
+          "word": "an",
+          "start": 9.242,
+          "end": 9.302,
+          "score": 0.751
+        },
+        {
+          "word": "eye",
+          "start": 9.442,
+          "end": 9.542,
+          "score": 0.685
+        },
+        {
+          "word": "on",
+          "start": 9.602,
+          "end": 9.662,
+          "score": 0.75
+        },
+        {
+          "word": "the",
+          "start": 9.682,
+          "end": 9.742,
+          "score": 0.998
+        },
+        {
+          "word": "map",
+          "start": 9.782,
+          "end": 9.962,
+          "score": 0.913
+        },
+        {
+          "word": "as",
+          "start": 10.062,
+          "end": 10.122,
+          "score": 0.762
+        },
+        {
+          "word": "we",
+          "start": 10.162,
+          "end": 10.243,
+          "score": 0.99
+        },
+        {
+          "word": "head",
+          "start": 10.283,
+          "end": 10.403,
+          "score": 0.852
+        },
+        {
+          "word": "west",
+          "start": 10.443,
+          "end": 10.703,
+          "score": 0.92
+        },
+        {
+          "word": "and",
+          "start": 10.963,
+          "end": 11.043,
+          "score": 0.836
+        },
+        {
+          "word": "see",
+          "start": 11.083,
+          "end": 11.203,
+          "score": 0.998
+        },
+        {
+          "word": "how",
+          "start": 11.243,
+          "end": 11.364,
+          "score": 0.887
+        },
+        {
+          "word": "ideas",
+          "start": 11.444,
+          "end": 11.764,
+          "score": 0.865
+        },
+        {
+          "word": "connect",
+          "start": 11.824,
+          "end": 12.124,
+          "score": 0.939
+        },
+        {
+          "word": "across",
+          "start": 12.204,
+          "end": 12.424,
+          "score": 0.92
+        },
+        {
+          "word": "oceans",
+          "start": 12.565,
+          "end": 12.825,
+          "score": 0.8
+        },
+        {
+          "word": "and",
+          "start": 12.945,
+          "end": 13.025,
+          "score": 0.867
+        },
+        {
+          "word": "centuries.",
+          "start": 13.085,
+          "end": 13.445,
+          "score": 0.911
+        }
+      ],
+      "avg_logprob": -0.07110925236095984
+    },
+    {
+      "start": 14.066,
+      "end": 17.188,
+      "text": "In Australia, James Harrison pioneered refrigeration, keeping our food fresh.",
+      "words": [
+        {
+          "word": "In",
+          "start": 14.066,
+          "end": 14.106,
+          "score": 1.0
+        },
+        {
+          "word": "Australia,",
+          "start": 14.166,
+          "end": 14.506,
+          "score": 0.949
+        },
+        {
+          "word": "James",
+          "start": 14.786,
+          "end": 14.967,
+          "score": 0.899
+        },
+        {
+          "word": "Harrison",
+          "start": 14.987,
+          "end": 15.307,
+          "score": 0.808
+        },
+        {
+          "word": "pioneered",
+          "start": 15.367,
+          "end": 15.687,
+          "score": 0.862
+        },
+        {
+          "word": "refrigeration,",
+          "start": 15.727,
+          "end": 16.208,
+          "score": 0.908
+        },
+        {
+          "word": "keeping",
+          "start": 16.408,
+          "end": 16.608,
+          "score": 0.859
+        },
+        {
+          "word": "our",
+          "start": 16.628,
+          "end": 16.708,
+          "score": 0.975
+        },
+        {
+          "word": "food",
+          "start": 16.748,
+          "end": 16.928,
+          "score": 0.848
+        },
+        {
+          "word": "fresh.",
+          "start": 16.968,
+          "end": 17.188,
+          "score": 0.88
+        }
+      ],
+      "avg_logprob": -0.07110925236095984
+    },
+    {
+      "start": 17.769,
+      "end": 22.293,
+      "text": "In Japan, Akira Yoshino helped develop lithium-ion batteries, powering phones and electric cars.",
+      "words": [
+        {
+          "word": "In",
+          "start": 17.769,
+          "end": 17.809,
+          "score": 1.0
+        },
+        {
+          "word": "Japan,",
+          "start": 17.849,
+          "end": 18.129,
+          "score": 0.944
+        },
+        {
+          "word": "Akira",
+          "start": 18.409,
+          "end": 18.71,
+          "score": 0.76
+        },
+        {
+          "word": "Yoshino",
+          "start": 18.75,
+          "end": 19.09,
+          "score": 0.773
+        },
+        {
+          "word": "helped",
+          "start": 19.31,
+          "end": 19.47,
+          "score": 0.689
+        },
+        {
+          "word": "develop",
+          "start": 19.49,
+          "end": 19.771,
+          "score": 0.737
+        },
+        {
+          "word": "lithium-ion",
+          "start": 19.831,
+          "end": 20.311,
+          "score": 0.773
+        },
+        {
+          "word": "batteries,",
+          "start": 20.351,
+          "end": 20.651,
+          "score": 0.928
+        },
+        {
+          "word": "powering",
+          "start": 21.012,
+          "end": 21.272,
+          "score": 0.923
+        },
+        {
+          "word": "phones",
+          "start": 21.332,
+          "end": 21.572,
+          "score": 0.602
+        },
+        {
+          "word": "and",
+          "start": 21.672,
+          "end": 21.732,
+          "score": 1.0
+        },
+        {
+          "word": "electric",
+          "start": 21.772,
+          "end": 22.032,
+          "score": 0.92
+        },
+        {
+          "word": "cars.",
+          "start": 22.052,
+          "end": 22.293,
+          "score": 0.906
+        }
+      ],
+      "avg_logprob": -0.07110925236095984
+    },
+    {
+      "start": 22.893,
+      "end": 28.538,
+      "text": "South Korea's Dawon Kang and Egypt's Mohammed Atala created the MOSFET, the tiny transistor inside modern computer chips.",
+      "words": [
+        {
+          "word": "South",
+          "start": 22.893,
+          "end": 23.073,
+          "score": 0.793
+        },
+        {
+          "word": "Korea's",
+          "start": 23.093,
+          "end": 23.394,
+          "score": 0.528
+        },
+        {
+          "word": "Dawon",
+          "start": 23.454,
+          "end": 23.674,
+          "score": 0.716
+        },
+        {
+          "word": "Kang",
+          "start": 23.694,
+          "end": 23.914,
+          "score": 0.851
+        },
+        {
+          "word": "and",
+          "start": 24.234,
+          "end": 24.314,
+          "score": 0.937
+        },
+        {
+          "word": "Egypt's",
+          "start": 24.434,
+          "end": 24.695,
+          "score": 0.809
+        },
+        {
+          "word": "Mohammed",
+          "start": 24.775,
+          "end": 25.055,
+          "score": 0.936
+        },
+        {
+          "word": "Atala",
+          "start": 25.095,
+          "end": 25.375,
+          "score": 0.881
+        },
+        {
+          "word": "created",
+          "start": 25.676,
+          "end": 25.996,
+          "score": 0.833
+        },
+        {
+          "word": "the",
+          "start": 26.016,
+          "end": 26.076,
+          "score": 0.996
+        },
+        {
+          "word": "MOSFET,",
+          "start": 26.096,
+          "end": 26.396,
+          "score": 0.87
+        },
+        {
+          "word": "the",
+          "start": 26.696,
+          "end": 26.776,
+          "score": 0.844
+        },
+        {
+          "word": "tiny",
+          "start": 26.816,
+          "end": 27.037,
+          "score": 0.87
+        },
+        {
+          "word": "transistor",
+          "start": 27.077,
+          "end": 27.477,
+          "score": 0.843
+        },
+        {
+          "word": "inside",
+          "start": 27.517,
+          "end": 27.797,
+          "score": 0.923
+        },
+        {
+          "word": "modern",
+          "start": 27.837,
+          "end": 28.037,
+          "score": 0.876
+        },
+        {
+          "word": "computer",
+          "start": 28.058,
+          "end": 28.338,
+          "score": 0.911
+        },
+        {
+          "word": "chips.",
+          "start": 28.358,
+          "end": 28.538,
+          "score": 0.788
+        }
+      ],
+      "avg_logprob": -0.07110925236095984
+    },
+    {
+      "start": 29.194,
+      "end": 33.097,
+      "text": " In China, Kailun improved paper-making, while Baicheng pioneered movable-type printing.",
+      "words": [
+        {
+          "word": "In",
+          "start": 29.194,
+          "end": 29.254,
+          "score": 0.757
+        },
+        {
+          "word": "China,",
+          "start": 29.294,
+          "end": 29.534,
+          "score": 0.776
+        },
+        {
+          "word": "Kailun",
+          "start": 29.815,
+          "end": 30.175,
+          "score": 0.732
+        },
+        {
+          "word": "improved",
+          "start": 30.235,
+          "end": 30.555,
+          "score": 0.792
+        },
+        {
+          "word": "paper-making,",
+          "start": 30.595,
+          "end": 31.015,
+          "score": 0.852
+        },
+        {
+          "word": "while",
+          "start": 31.276,
+          "end": 31.416,
+          "score": 0.926
+        },
+        {
+          "word": "Baicheng",
+          "start": 31.456,
+          "end": 31.836,
+          "score": 0.595
+        },
+        {
+          "word": "pioneered",
+          "start": 31.856,
+          "end": 32.256,
+          "score": 0.824
+        },
+        {
+          "word": "movable-type",
+          "start": 32.336,
+          "end": 32.817,
+          "score": 0.894
+        },
+        {
+          "word": "printing.",
+          "start": 32.837,
+          "end": 33.097,
+          "score": 0.897
+        }
+      ],
+      "avg_logprob": -0.10487317192283543
+    },
+    {
+      "start": 33.998,
+      "end": 36.179,
+      "text": "Johannes Gutenberg later transformed printing in Germany.",
+      "words": [
+        {
+          "word": "Johannes",
+          "start": 33.998,
+          "end": 34.318,
+          "score": 0.699
+        },
+        {
+          "word": "Gutenberg",
+          "start": 34.338,
+          "end": 34.718,
+          "score": 0.834
+        },
+        {
+          "word": "later",
+          "start": 34.778,
+          "end": 34.978,
+          "score": 0.843
+        },
+        {
+          "word": "transformed",
+          "start": 35.018,
+          "end": 35.399,
+          "score": 0.954
+        },
+        {
+          "word": "printing",
+          "start": 35.439,
+          "end": 35.719,
+          "score": 0.739
+        },
+        {
+          "word": "in",
+          "start": 35.779,
+          "end": 35.859,
+          "score": 0.751
+        },
+        {
+          "word": "Germany.",
+          "start": 35.899,
+          "end": 36.179,
+          "score": 0.912
+        }
+      ],
+      "avg_logprob": -0.10487317192283543
+    },
+    {
+      "start": 36.64,
+      "end": 41.103,
+      "text": "In India, Brahmagupta established mathematical rules for zero, helping make modern computing possible.",
+      "words": [
+        {
+          "word": "In",
+          "start": 36.64,
+          "end": 36.72,
+          "score": 0.584
+        },
+        {
+          "word": "India,",
+          "start": 36.78,
+          "end": 37.02,
+          "score": 1.0
+        },
+        {
+          "word": "Brahmagupta",
+          "start": 37.22,
+          "end": 37.661,
+          "score": 0.831
+        },
+        {
+          "word": "established",
+          "start": 37.761,
+          "end": 38.121,
+          "score": 0.819
+        },
+        {
+          "word": "mathematical",
+          "start": 38.161,
+          "end": 38.601,
+          "score": 0.771
+        },
+        {
+          "word": "rules",
+          "start": 38.641,
+          "end": 38.861,
+          "score": 0.832
+        },
+        {
+          "word": "for",
+          "start": 38.921,
+          "end": 39.022,
+          "score": 0.833
+        },
+        {
+          "word": "zero,",
+          "start": 39.042,
+          "end": 39.322,
+          "score": 0.886
+        },
+        {
+          "word": "helping",
+          "start": 39.682,
+          "end": 39.902,
+          "score": 0.861
+        },
+        {
+          "word": "make",
+          "start": 39.922,
+          "end": 40.102,
+          "score": 0.664
+        },
+        {
+          "word": "modern",
+          "start": 40.162,
+          "end": 40.363,
+          "score": 0.836
+        },
+        {
+          "word": "computing",
+          "start": 40.403,
+          "end": 40.783,
+          "score": 0.827
+        },
+        {
+          "word": "possible.",
+          "start": 40.823,
+          "end": 41.103,
+          "score": 0.987
+        }
+      ],
+      "avg_logprob": -0.10487317192283543
+    },
+    {
+      "start": 41.924,
+      "end": 43.625,
+      "text": "Try writing 100 without a zero.",
+      "words": [
+        {
+          "word": "Try",
+          "start": 41.924,
+          "end": 42.104,
+          "score": 0.955
+        },
+        {
+          "word": "writing",
+          "start": 42.144,
+          "end": 42.404,
+          "score": 0.863
+        },
+        {
+          "word": "100",
+          "start": 42.424,
+          "end": 42.925,
+          "score": 0.599
+        },
+        {
+          "word": "without",
+          "start": 43.025,
+          "end": 43.265,
+          "score": 0.876
+        },
+        {
+          "word": "a",
+          "start": 43.285,
+          "end": 43.305,
+          "score": 0.889
+        },
+        {
+          "word": "zero.",
+          "start": 43.345,
+          "end": 43.625,
+          "score": 0.949
+        }
+      ],
+      "avg_logprob": -0.10487317192283543
+    },
+    {
+      "start": 44.165,
+      "end": 45.446,
+      "text": "That little symbol does a lot of work.",
+      "words": [
+        {
+          "word": "That",
+          "start": 44.165,
+          "end": 44.266,
+          "score": 0.878
+        },
+        {
+          "word": "little",
+          "start": 44.286,
+          "end": 44.466,
+          "score": 0.916
+        },
+        {
+          "word": "symbol",
+          "start": 44.486,
+          "end": 44.766,
+          "score": 0.892
+        },
+        {
+          "word": "does",
+          "start": 44.826,
+          "end": 44.946,
+          "score": 0.891
+        },
+        {
+          "word": "a",
+          "start": 44.966,
+          "end": 45.006,
+          "score": 0.489
+        },
+        {
+          "word": "lot",
+          "start": 45.026,
+          "end": 45.166,
+          "score": 0.741
+        },
+        {
+          "word": "of",
+          "start": 45.186,
+          "end": 45.226,
+          "score": 1.0
+        },
+        {
+          "word": "work.",
+          "start": 45.266,
+          "end": 45.446,
+          "score": 0.884
+        }
+      ],
+      "avg_logprob": -0.10487317192283543
+    },
+    {
+      "start": 46.347,
+      "end": 50.61,
+      "text": "In Baghdad, Al-Khwarizmi developed algebra, essential to engineering and computer programming.",
+      "words": [
+        {
+          "word": "In",
+          "start": 46.347,
+          "end": 46.407,
+          "score": 0.937
+        },
+        {
+          "word": "Baghdad,",
+          "start": 46.447,
+          "end": 46.808,
+          "score": 0.918
+        },
+        {
+          "word": "Al-Khwarizmi",
+          "start": 47.108,
+          "end": 47.648,
+          "score": 0.738
+        },
+        {
+          "word": "developed",
+          "start": 47.708,
+          "end": 48.008,
+          "score": 0.873
+        },
+        {
+          "word": "algebra,",
+          "start": 48.109,
+          "end": 48.429,
+          "score": 0.842
+        },
+        {
+          "word": "essential",
+          "start": 48.809,
+          "end": 49.169,
+          "score": 0.902
+        },
+        {
+          "word": "to",
+          "start": 49.209,
+          "end": 49.289,
+          "score": 0.512
+        },
+        {
+          "word": "engineering",
+          "start": 49.329,
+          "end": 49.71,
+          "score": 0.897
+        },
+        {
+          "word": "and",
+          "start": 49.79,
+          "end": 49.87,
+          "score": 0.847
+        },
+        {
+          "word": "computer",
+          "start": 49.91,
+          "end": 50.21,
+          "score": 0.906
+        },
+        {
+          "word": "programming.",
+          "start": 50.25,
+          "end": 50.61,
+          "score": 0.942
+        }
+      ],
+      "avg_logprob": -0.10487317192283543
+    },
+    {
+      "start": 51.071,
+      "end": 55.194,
+      "text": "Working in Egypt, Ibn Al-Haitham transformed optics, helping lay the foundations for cameras.",
+      "words": [
+        {
+          "word": "Working",
+          "start": 51.071,
+          "end": 51.311,
+          "score": 0.926
+        },
+        {
+          "word": "in",
+          "start": 51.351,
+          "end": 51.411,
+          "score": 0.75
+        },
+        {
+          "word": "Egypt,",
+          "start": 51.511,
+          "end": 51.771,
+          "score": 0.868
+        },
+        {
+          "word": "Ibn",
+          "start": 51.911,
+          "end": 52.112,
+          "score": 0.75
+        },
+        {
+          "word": "Al-Haitham",
+          "start": 52.152,
+          "end": 52.592,
+          "score": 0.75
+        },
+        {
+          "word": "transformed",
+          "start": 52.652,
+          "end": 53.072,
+          "score": 0.907
+        },
+        {
+          "word": "optics,",
+          "start": 53.132,
+          "end": 53.433,
+          "score": 0.99
+        },
+        {
+          "word": "helping",
+          "start": 53.753,
+          "end": 53.973,
+          "score": 0.886
+        },
+        {
+          "word": "lay",
+          "start": 54.013,
+          "end": 54.113,
+          "score": 0.935
+        },
+        {
+          "word": "the",
+          "start": 54.153,
+          "end": 54.213,
+          "score": 0.977
+        },
+        {
+          "word": "foundations",
+          "start": 54.233,
+          "end": 54.714,
+          "score": 0.825
+        },
+        {
+          "word": "for",
+          "start": 54.774,
+          "end": 54.854,
+          "score": 0.949
+        },
+        {
+          "word": "cameras.",
+          "start": 54.874,
+          "end": 55.194,
+          "score": 0.893
+        }
+      ],
+      "avg_logprob": -0.10487317192283543
+    },
+    {
+      "start": 55.958,
+      "end": 61.4,
+      "text": " British engineer Robert Silver pioneered desalination technology deployed in Kuwait, turning seawater into drinking water.",
+      "words": [
+        {
+          "word": "British",
+          "start": 55.958,
+          "end": 56.198,
+          "score": 0.85
+        },
+        {
+          "word": "engineer",
+          "start": 56.278,
+          "end": 56.578,
+          "score": 0.914
+        },
+        {
+          "word": "Robert",
+          "start": 56.638,
+          "end": 56.818,
+          "score": 0.922
+        },
+        {
+          "word": "Silver",
+          "start": 56.858,
+          "end": 57.118,
+          "score": 0.818
+        },
+        {
+          "word": "pioneered",
+          "start": 57.339,
+          "end": 57.759,
+          "score": 0.816
+        },
+        {
+          "word": "desalination",
+          "start": 57.859,
+          "end": 58.399,
+          "score": 0.838
+        },
+        {
+          "word": "technology",
+          "start": 58.419,
+          "end": 58.859,
+          "score": 0.885
+        },
+        {
+          "word": "deployed",
+          "start": 58.919,
+          "end": 59.259,
+          "score": 0.919
+        },
+        {
+          "word": "in",
+          "start": 59.279,
+          "end": 59.339,
+          "score": 0.862
+        },
+        {
+          "word": "Kuwait,",
+          "start": 59.359,
+          "end": 59.66,
+          "score": 0.686
+        },
+        {
+          "word": "turning",
+          "start": 59.96,
+          "end": 60.18,
+          "score": 0.922
+        },
+        {
+          "word": "seawater",
+          "start": 60.24,
+          "end": 60.64,
+          "score": 0.822
+        },
+        {
+          "word": "into",
+          "start": 60.74,
+          "end": 60.88,
+          "score": 0.936
+        },
+        {
+          "word": "drinking",
+          "start": 60.92,
+          "end": 61.16,
+          "score": 0.858
+        },
+        {
+          "word": "water.",
+          "start": 61.18,
+          "end": 61.4,
+          "score": 0.847
+        }
+      ],
+      "avg_logprob": -0.06973028365861286
+    },
+    {
+      "start": 62.021,
+      "end": 67.563,
+      "text": "In Italy, Enrico Fermi helped develop the first nuclear reactor, alongside scientists including Canada's Walter Zinn.",
+      "words": [
+        {
+          "word": "In",
+          "start": 62.021,
+          "end": 62.081,
+          "score": 0.768
+        },
+        {
+          "word": "Italy,",
+          "start": 62.121,
+          "end": 62.401,
+          "score": 0.771
+        },
+        {
+          "word": "Enrico",
+          "start": 62.641,
+          "end": 62.981,
+          "score": 0.64
+        },
+        {
+          "word": "Fermi",
+          "start": 63.021,
+          "end": 63.321,
+          "score": 0.838
+        },
+        {
+          "word": "helped",
+          "start": 63.381,
+          "end": 63.581,
+          "score": 0.703
+        },
+        {
+          "word": "develop",
+          "start": 63.641,
+          "end": 63.901,
+          "score": 0.757
+        },
+        {
+          "word": "the",
+          "start": 63.921,
+          "end": 64.001,
+          "score": 0.836
+        },
+        {
+          "word": "first",
+          "start": 64.041,
+          "end": 64.261,
+          "score": 0.744
+        },
+        {
+          "word": "nuclear",
+          "start": 64.342,
+          "end": 64.622,
+          "score": 0.728
+        },
+        {
+          "word": "reactor,",
+          "start": 64.642,
+          "end": 64.982,
+          "score": 0.961
+        },
+        {
+          "word": "alongside",
+          "start": 65.322,
+          "end": 65.722,
+          "score": 0.897
+        },
+        {
+          "word": "scientists",
+          "start": 65.762,
+          "end": 66.202,
+          "score": 0.863
+        },
+        {
+          "word": "including",
+          "start": 66.282,
+          "end": 66.622,
+          "score": 0.882
+        },
+        {
+          "word": "Canada's",
+          "start": 66.682,
+          "end": 67.023,
+          "score": 0.824
+        },
+        {
+          "word": "Walter",
+          "start": 67.103,
+          "end": 67.383,
+          "score": 0.864
+        },
+        {
+          "word": "Zinn.",
+          "start": 67.403,
+          "end": 67.563,
+          "score": 0.697
+        }
+      ],
+      "avg_logprob": -0.06973028365861286
+    },
+    {
+      "start": 68.423,
+      "end": 72.725,
+      "text": "Born in today's Croatia, Nikola Tesla pioneered alternating current systems that power our cities.",
+      "words": [
+        {
+          "word": "Born",
+          "start": 68.423,
+          "end": 68.623,
+          "score": 0.95
+        },
+        {
+          "word": "in",
+          "start": 68.643,
+          "end": 68.703,
+          "score": 0.8
+        },
+        {
+          "word": "today's",
+          "start": 68.723,
+          "end": 68.983,
+          "score": 0.887
+        },
+        {
+          "word": "Croatia,",
+          "start": 69.023,
+          "end": 69.404,
+          "score": 0.833
+        },
+        {
+          "word": "Nikola",
+          "start": 69.704,
+          "end": 69.964,
+          "score": 0.69
+        },
+        {
+          "word": "Tesla",
+          "start": 69.984,
+          "end": 70.284,
+          "score": 0.728
+        },
+        {
+          "word": "pioneered",
+          "start": 70.424,
+          "end": 70.844,
+          "score": 0.845
+        },
+        {
+          "word": "alternating",
+          "start": 70.924,
+          "end": 71.324,
+          "score": 0.864
+        },
+        {
+          "word": "current",
+          "start": 71.344,
+          "end": 71.565,
+          "score": 0.951
+        },
+        {
+          "word": "systems",
+          "start": 71.585,
+          "end": 71.885,
+          "score": 0.854
+        },
+        {
+          "word": "that",
+          "start": 71.925,
+          "end": 72.025,
+          "score": 0.878
+        },
+        {
+          "word": "power",
+          "start": 72.065,
+          "end": 72.325,
+          "score": 0.943
+        },
+        {
+          "word": "our",
+          "start": 72.365,
+          "end": 72.465,
+          "score": 0.796
+        },
+        {
+          "word": "cities.",
+          "start": 72.485,
+          "end": 72.725,
+          "score": 0.816
+        }
+      ],
+      "avg_logprob": -0.06973028365861286
+    },
+    {
+      "start": 73.445,
+      "end": 76.507,
+      "text": "In Germany, Otto and Diesel developed engines that power cars and trucks.",
+      "words": [
+        {
+          "word": "In",
+          "start": 73.445,
+          "end": 73.505,
+          "score": 0.801
+        },
+        {
+          "word": "Germany,",
+          "start": 73.525,
+          "end": 73.845,
+          "score": 0.893
+        },
+        {
+          "word": "Otto",
+          "start": 74.106,
+          "end": 74.346,
+          "score": 0.912
+        },
+        {
+          "word": "and",
+          "start": 74.406,
+          "end": 74.486,
+          "score": 0.833
+        },
+        {
+          "word": "Diesel",
+          "start": 74.506,
+          "end": 74.786,
+          "score": 0.61
+        },
+        {
+          "word": "developed",
+          "start": 74.806,
+          "end": 75.086,
+          "score": 0.765
+        },
+        {
+          "word": "engines",
+          "start": 75.146,
+          "end": 75.406,
+          "score": 0.911
+        },
+        {
+          "word": "that",
+          "start": 75.446,
+          "end": 75.546,
+          "score": 1.0
+        },
+        {
+          "word": "power",
+          "start": 75.606,
+          "end": 75.826,
+          "score": 0.992
+        },
+        {
+          "word": "cars",
+          "start": 75.846,
+          "end": 76.086,
+          "score": 0.826
+        },
+        {
+          "word": "and",
+          "start": 76.146,
+          "end": 76.226,
+          "score": 0.834
+        },
+        {
+          "word": "trucks.",
+          "start": 76.246,
+          "end": 76.507,
+          "score": 0.933
+        }
+      ],
+      "avg_logprob": -0.06973028365861286
+    },
+    {
+      "start": 77.207,
+      "end": 80.108,
+      "text": "Haber and Bosch made fertilizer production possible on an industrial scale.",
+      "words": [
+        {
+          "word": "Haber",
+          "start": 77.207,
+          "end": 77.447,
+          "score": 0.849
+        },
+        {
+          "word": "and",
+          "start": 77.487,
+          "end": 77.567,
+          "score": 0.834
+        },
+        {
+          "word": "Bosch",
+          "start": 77.627,
+          "end": 77.867,
+          "score": 0.768
+        },
+        {
+          "word": "made",
+          "start": 77.927,
+          "end": 78.067,
+          "score": 0.852
+        },
+        {
+          "word": "fertilizer",
+          "start": 78.107,
+          "end": 78.487,
+          "score": 0.728
+        },
+        {
+          "word": "production",
+          "start": 78.507,
+          "end": 78.808,
+          "score": 0.95
+        },
+        {
+          "word": "possible",
+          "start": 78.848,
+          "end": 79.148,
+          "score": 0.898
+        },
+        {
+          "word": "on",
+          "start": 79.308,
+          "end": 79.368,
+          "score": 0.749
+        },
+        {
+          "word": "an",
+          "start": 79.388,
+          "end": 79.428,
+          "score": 0.99
+        },
+        {
+          "word": "industrial",
+          "start": 79.468,
+          "end": 79.848,
+          "score": 0.923
+        },
+        {
+          "word": "scale.",
+          "start": 79.888,
+          "end": 80.108,
+          "score": 0.834
+        }
+      ],
+      "avg_logprob": -0.06973028365861286
+    },
+    {
+      "start": 80.928,
+      "end": 84.53,
+      "text": "Wilhelm Runken discovered X-rays, allowing doctors to see inside our bodies",
+      "words": [
+        {
+          "word": "Wilhelm",
+          "start": 80.928,
+          "end": 81.289,
+          "score": 0.599
+        },
+        {
+          "word": "Runken",
+          "start": 81.329,
+          "end": 81.609,
+          "score": 0.831
+        },
+        {
+          "word": "discovered",
+          "start": 81.849,
+          "end": 82.169,
+          "score": 0.838
+        },
+        {
+          "word": "X-rays,",
+          "start": 82.269,
+          "end": 82.589,
+          "score": 0.908
+        },
+        {
+          "word": "allowing",
+          "start": 82.929,
+          "end": 83.169,
+          "score": 0.933
+        },
+        {
+          "word": "doctors",
+          "start": 83.189,
+          "end": 83.49,
+          "score": 0.781
+        },
+        {
+          "word": "to",
+          "start": 83.53,
+          "end": 83.61,
+          "score": 0.802
+        },
+        {
+          "word": "see",
+          "start": 83.65,
+          "end": 83.81,
+          "score": 0.98
+        },
+        {
+          "word": "inside",
+          "start": 83.91,
+          "end": 84.21,
+          "score": 0.884
+        },
+        {
+          "word": "our",
+          "start": 84.25,
+          "end": 84.31,
+          "score": 1.0
+        },
+        {
+          "word": "bodies",
+          "start": 84.33,
+          "end": 84.53,
+          "score": 0.687
+        }
+      ],
+      "avg_logprob": -0.06973028365861286
+    },
+    {
+      "start": 85.086,
+      "end": 88.329,
+      "text": " Hans von Ohain and Britons Frank Whittle independently developed jet engines.",
+      "words": [
+        {
+          "word": "Hans",
+          "start": 85.086,
+          "end": 85.266,
+          "score": 0.839
+        },
+        {
+          "word": "von",
+          "start": 85.286,
+          "end": 85.406,
+          "score": 0.717
+        },
+        {
+          "word": "Ohain",
+          "start": 85.486,
+          "end": 85.747,
+          "score": 0.618
+        },
+        {
+          "word": "and",
+          "start": 85.867,
+          "end": 85.947,
+          "score": 0.834
+        },
+        {
+          "word": "Britons",
+          "start": 85.987,
+          "end": 86.247,
+          "score": 0.817
+        },
+        {
+          "word": "Frank",
+          "start": 86.287,
+          "end": 86.467,
+          "score": 0.843
+        },
+        {
+          "word": "Whittle",
+          "start": 86.507,
+          "end": 86.727,
+          "score": 0.834
+        },
+        {
+          "word": "independently",
+          "start": 86.988,
+          "end": 87.468,
+          "score": 0.898
+        },
+        {
+          "word": "developed",
+          "start": 87.508,
+          "end": 87.808,
+          "score": 0.851
+        },
+        {
+          "word": "jet",
+          "start": 87.868,
+          "end": 88.048,
+          "score": 0.85
+        },
+        {
+          "word": "engines.",
+          "start": 88.089,
+          "end": 88.329,
+          "score": 0.84
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 88.989,
+      "end": 92.892,
+      "text": "In France, Joseph Monnier pioneered reinforced concrete, used in buildings and bridges.",
+      "words": [
+        {
+          "word": "In",
+          "start": 88.989,
+          "end": 89.049,
+          "score": 0.96
+        },
+        {
+          "word": "France,",
+          "start": 89.089,
+          "end": 89.37,
+          "score": 0.84
+        },
+        {
+          "word": "Joseph",
+          "start": 89.57,
+          "end": 89.83,
+          "score": 0.884
+        },
+        {
+          "word": "Monnier",
+          "start": 89.85,
+          "end": 90.15,
+          "score": 0.757
+        },
+        {
+          "word": "pioneered",
+          "start": 90.21,
+          "end": 90.611,
+          "score": 0.692
+        },
+        {
+          "word": "reinforced",
+          "start": 90.651,
+          "end": 91.051,
+          "score": 0.839
+        },
+        {
+          "word": "concrete,",
+          "start": 91.091,
+          "end": 91.411,
+          "score": 0.867
+        },
+        {
+          "word": "used",
+          "start": 91.852,
+          "end": 91.992,
+          "score": 0.885
+        },
+        {
+          "word": "in",
+          "start": 92.012,
+          "end": 92.072,
+          "score": 0.906
+        },
+        {
+          "word": "buildings",
+          "start": 92.112,
+          "end": 92.452,
+          "score": 0.726
+        },
+        {
+          "word": "and",
+          "start": 92.532,
+          "end": 92.612,
+          "score": 0.834
+        },
+        {
+          "word": "bridges.",
+          "start": 92.632,
+          "end": 92.892,
+          "score": 0.798
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 93.473,
+      "end": 95.935,
+      "text": "Britons James Watt improved steam engines, transforming factories.",
+      "words": [
+        {
+          "word": "Britons",
+          "start": 93.473,
+          "end": 93.753,
+          "score": 0.779
+        },
+        {
+          "word": "James",
+          "start": 93.773,
+          "end": 93.993,
+          "score": 0.739
+        },
+        {
+          "word": "Watt",
+          "start": 94.033,
+          "end": 94.194,
+          "score": 0.66
+        },
+        {
+          "word": "improved",
+          "start": 94.234,
+          "end": 94.514,
+          "score": 0.85
+        },
+        {
+          "word": "steam",
+          "start": 94.534,
+          "end": 94.714,
+          "score": 0.799
+        },
+        {
+          "word": "engines,",
+          "start": 94.754,
+          "end": 94.994,
+          "score": 0.931
+        },
+        {
+          "word": "transforming",
+          "start": 95.134,
+          "end": 95.555,
+          "score": 0.887
+        },
+        {
+          "word": "factories.",
+          "start": 95.595,
+          "end": 95.935,
+          "score": 0.891
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 96.716,
+      "end": 100.659,
+      "text": "Brahma and Armstrong pioneered hydraulics, giving enormous strength to cranes and excavators.",
+      "words": [
+        {
+          "word": "Brahma",
+          "start": 96.716,
+          "end": 96.996,
+          "score": 0.785
+        },
+        {
+          "word": "and",
+          "start": 97.056,
+          "end": 97.156,
+          "score": 0.688
+        },
+        {
+          "word": "Armstrong",
+          "start": 97.216,
+          "end": 97.576,
+          "score": 0.865
+        },
+        {
+          "word": "pioneered",
+          "start": 97.656,
+          "end": 97.957,
+          "score": 0.723
+        },
+        {
+          "word": "hydraulics,",
+          "start": 97.977,
+          "end": 98.357,
+          "score": 0.869
+        },
+        {
+          "word": "giving",
+          "start": 98.757,
+          "end": 98.937,
+          "score": 0.831
+        },
+        {
+          "word": "enormous",
+          "start": 98.957,
+          "end": 99.278,
+          "score": 0.879
+        },
+        {
+          "word": "strength",
+          "start": 99.298,
+          "end": 99.558,
+          "score": 0.746
+        },
+        {
+          "word": "to",
+          "start": 99.618,
+          "end": 99.698,
+          "score": 0.752
+        },
+        {
+          "word": "cranes",
+          "start": 99.738,
+          "end": 100.018,
+          "score": 0.729
+        },
+        {
+          "word": "and",
+          "start": 100.058,
+          "end": 100.138,
+          "score": 0.834
+        },
+        {
+          "word": "excavators.",
+          "start": 100.198,
+          "end": 100.659,
+          "score": 0.949
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 101.459,
+      "end": 102.881,
+      "text": "Henry Bessemer made steel cheaper.",
+      "words": [
+        {
+          "word": "Henry",
+          "start": 101.459,
+          "end": 101.62,
+          "score": 0.858
+        },
+        {
+          "word": "Bessemer",
+          "start": 101.66,
+          "end": 101.96,
+          "score": 0.772
+        },
+        {
+          "word": "made",
+          "start": 102.04,
+          "end": 102.18,
+          "score": 0.88
+        },
+        {
+          "word": "steel",
+          "start": 102.26,
+          "end": 102.56,
+          "score": 0.817
+        },
+        {
+          "word": "cheaper.",
+          "start": 102.62,
+          "end": 102.881,
+          "score": 0.919
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 103.381,
+      "end": 105.363,
+      "text": "Michael Faraday discovered how to generate electricity.",
+      "words": [
+        {
+          "word": "Michael",
+          "start": 103.381,
+          "end": 103.581,
+          "score": 0.926
+        },
+        {
+          "word": "Faraday",
+          "start": 103.621,
+          "end": 103.922,
+          "score": 0.845
+        },
+        {
+          "word": "discovered",
+          "start": 103.962,
+          "end": 104.282,
+          "score": 0.896
+        },
+        {
+          "word": "how",
+          "start": 104.362,
+          "end": 104.462,
+          "score": 0.97
+        },
+        {
+          "word": "to",
+          "start": 104.482,
+          "end": 104.542,
+          "score": 0.768
+        },
+        {
+          "word": "generate",
+          "start": 104.602,
+          "end": 104.882,
+          "score": 0.821
+        },
+        {
+          "word": "electricity.",
+          "start": 104.922,
+          "end": 105.363,
+          "score": 0.937
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 105.863,
+      "end": 108.705,
+      "text": "Joseph Bazalgette built modern sewers, making cities healthier.",
+      "words": [
+        {
+          "word": "Joseph",
+          "start": 105.863,
+          "end": 106.163,
+          "score": 0.95
+        },
+        {
+          "word": "Bazalgette",
+          "start": 106.203,
+          "end": 106.684,
+          "score": 0.848
+        },
+        {
+          "word": "built",
+          "start": 106.904,
+          "end": 107.084,
+          "score": 0.84
+        },
+        {
+          "word": "modern",
+          "start": 107.124,
+          "end": 107.344,
+          "score": 0.904
+        },
+        {
+          "word": "sewers,",
+          "start": 107.384,
+          "end": 107.645,
+          "score": 0.921
+        },
+        {
+          "word": "making",
+          "start": 107.845,
+          "end": 108.045,
+          "score": 0.917
+        },
+        {
+          "word": "cities",
+          "start": 108.085,
+          "end": 108.325,
+          "score": 0.776
+        },
+        {
+          "word": "healthier.",
+          "start": 108.385,
+          "end": 108.705,
+          "score": 0.894
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 109.426,
+      "end": 112.228,
+      "text": "Some of the ideas that changed everyday life are the ones we rarely see.",
+      "words": [
+        {
+          "word": "Some",
+          "start": 109.426,
+          "end": 109.526,
+          "score": 0.876
+        },
+        {
+          "word": "of",
+          "start": 109.566,
+          "end": 109.606,
+          "score": 1.0
+        },
+        {
+          "word": "the",
+          "start": 109.626,
+          "end": 109.706,
+          "score": 0.806
+        },
+        {
+          "word": "ideas",
+          "start": 109.746,
+          "end": 110.047,
+          "score": 0.838
+        },
+        {
+          "word": "that",
+          "start": 110.087,
+          "end": 110.207,
+          "score": 0.882
+        },
+        {
+          "word": "changed",
+          "start": 110.227,
+          "end": 110.507,
+          "score": 0.785
+        },
+        {
+          "word": "everyday",
+          "start": 110.567,
+          "end": 110.827,
+          "score": 0.767
+        },
+        {
+          "word": "life",
+          "start": 110.867,
+          "end": 111.047,
+          "score": 0.872
+        },
+        {
+          "word": "are",
+          "start": 111.248,
+          "end": 111.308,
+          "score": 0.816
+        },
+        {
+          "word": "the",
+          "start": 111.328,
+          "end": 111.408,
+          "score": 0.829
+        },
+        {
+          "word": "ones",
+          "start": 111.468,
+          "end": 111.608,
+          "score": 0.78
+        },
+        {
+          "word": "we",
+          "start": 111.648,
+          "end": 111.748,
+          "score": 0.833
+        },
+        {
+          "word": "rarely",
+          "start": 111.788,
+          "end": 112.008,
+          "score": 0.863
+        },
+        {
+          "word": "see.",
+          "start": 112.048,
+          "end": 112.228,
+          "score": 0.816
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 112.769,
+      "end": 114.21,
+      "text": "Edward Jenner pioneered vaccination.",
+      "words": [
+        {
+          "word": "Edward",
+          "start": 112.769,
+          "end": 112.949,
+          "score": 0.954
+        },
+        {
+          "word": "Jenner",
+          "start": 112.989,
+          "end": 113.249,
+          "score": 0.555
+        },
+        {
+          "word": "pioneered",
+          "start": 113.329,
+          "end": 113.71,
+          "score": 0.865
+        },
+        {
+          "word": "vaccination.",
+          "start": 113.75,
+          "end": 114.21,
+          "score": 0.985
+        }
+      ],
+      "avg_logprob": -0.07071270945213609
+    },
+    {
+      "start": 114.698,
+      "end": 118.321,
+      "text": " Alexander Fleming discovered penicillin, later developed into medicine by other scientists.",
+      "words": [
+        {
+          "word": "Alexander",
+          "start": 114.698,
+          "end": 115.078,
+          "score": 0.87
+        },
+        {
+          "word": "Fleming",
+          "start": 115.118,
+          "end": 115.379,
+          "score": 0.872
+        },
+        {
+          "word": "discovered",
+          "start": 115.419,
+          "end": 115.759,
+          "score": 0.817
+        },
+        {
+          "word": "penicillin,",
+          "start": 115.799,
+          "end": 116.219,
+          "score": 0.834
+        },
+        {
+          "word": "later",
+          "start": 116.52,
+          "end": 116.74,
+          "score": 0.797
+        },
+        {
+          "word": "developed",
+          "start": 116.76,
+          "end": 117.04,
+          "score": 0.921
+        },
+        {
+          "word": "into",
+          "start": 117.06,
+          "end": 117.2,
+          "score": 0.879
+        },
+        {
+          "word": "medicine",
+          "start": 117.26,
+          "end": 117.561,
+          "score": 0.955
+        },
+        {
+          "word": "by",
+          "start": 117.601,
+          "end": 117.721,
+          "score": 0.701
+        },
+        {
+          "word": "other",
+          "start": 117.781,
+          "end": 117.921,
+          "score": 0.903
+        },
+        {
+          "word": "scientists.",
+          "start": 117.941,
+          "end": 118.321,
+          "score": 0.884
+        }
+      ],
+      "avg_logprob": -0.06193942698288937
+    },
+    {
+      "start": 119.282,
+      "end": 122.365,
+      "text": "Chinese-born Charles Cao pioneered fibre optic communication.",
+      "words": [
+        {
+          "word": "Chinese-born",
+          "start": 119.282,
+          "end": 119.863,
+          "score": 0.787
+        },
+        {
+          "word": "Charles",
+          "start": 119.923,
+          "end": 120.223,
+          "score": 0.802
+        },
+        {
+          "word": "Cao",
+          "start": 120.243,
+          "end": 120.503,
+          "score": 0.59
+        },
+        {
+          "word": "pioneered",
+          "start": 120.844,
+          "end": 121.224,
+          "score": 0.871
+        },
+        {
+          "word": "fibre",
+          "start": 121.304,
+          "end": 121.544,
+          "score": 0.858
+        },
+        {
+          "word": "optic",
+          "start": 121.604,
+          "end": 121.824,
+          "score": 0.881
+        },
+        {
+          "word": "communication.",
+          "start": 121.844,
+          "end": 122.365,
+          "score": 0.877
+        }
+      ],
+      "avg_logprob": -0.06193942698288937
+    },
+    {
+      "start": 122.885,
+      "end": 125.328,
+      "text": "Britain's Tim Berners-Lee invented the World Wide Web.",
+      "words": [
+        {
+          "word": "Britain's",
+          "start": 122.885,
+          "end": 123.206,
+          "score": 0.74
+        },
+        {
+          "word": "Tim",
+          "start": 123.306,
+          "end": 123.506,
+          "score": 0.963
+        },
+        {
+          "word": "Berners-Lee",
+          "start": 123.526,
+          "end": 124.066,
+          "score": 0.784
+        },
+        {
+          "word": "invented",
+          "start": 124.227,
+          "end": 124.567,
+          "score": 0.875
+        },
+        {
+          "word": "the",
+          "start": 124.607,
+          "end": 124.667,
+          "score": 0.999
+        },
+        {
+          "word": "World",
+          "start": 124.707,
+          "end": 124.887,
+          "score": 0.898
+        },
+        {
+          "word": "Wide",
+          "start": 124.927,
+          "end": 125.107,
+          "score": 0.938
+        },
+        {
+          "word": "Web.",
+          "start": 125.127,
+          "end": 125.328,
+          "score": 0.907
+        }
+      ],
+      "avg_logprob": -0.06193942698288937
+    },
+    {
+      "start": 125.968,
+      "end": 130.132,
+      "text": "In Canada, Frederick Banting and his team discovered insulin treatment, saving countless lives.",
+      "words": [
+        {
+          "word": "In",
+          "start": 125.968,
+          "end": 126.028,
+          "score": 0.861
+        },
+        {
+          "word": "Canada,",
+          "start": 126.068,
+          "end": 126.409,
+          "score": 0.919
+        },
+        {
+          "word": "Frederick",
+          "start": 126.549,
+          "end": 126.849,
+          "score": 0.692
+        },
+        {
+          "word": "Banting",
+          "start": 126.889,
+          "end": 127.209,
+          "score": 0.881
+        },
+        {
+          "word": "and",
+          "start": 127.249,
+          "end": 127.309,
+          "score": 1.0
+        },
+        {
+          "word": "his",
+          "start": 127.349,
+          "end": 127.429,
+          "score": 0.833
+        },
+        {
+          "word": "team",
+          "start": 127.45,
+          "end": 127.65,
+          "score": 0.998
+        },
+        {
+          "word": "discovered",
+          "start": 127.69,
+          "end": 128.05,
+          "score": 0.84
+        },
+        {
+          "word": "insulin",
+          "start": 128.15,
+          "end": 128.43,
+          "score": 0.701
+        },
+        {
+          "word": "treatment,",
+          "start": 128.45,
+          "end": 128.751,
+          "score": 0.908
+        },
+        {
+          "word": "saving",
+          "start": 129.111,
+          "end": 129.371,
+          "score": 0.786
+        },
+        {
+          "word": "countless",
+          "start": 129.471,
+          "end": 129.812,
+          "score": 0.883
+        },
+        {
+          "word": "lives.",
+          "start": 129.852,
+          "end": 130.132,
+          "score": 0.968
+        }
+      ],
+      "avg_logprob": -0.06193942698288937
+    },
+    {
+      "start": 130.853,
+      "end": 135.196,
+      "text": "Scottish-born Alexander Graham Bell helped develop the telephone, connecting people across continents.",
+      "words": [
+        {
+          "word": "Scottish-born",
+          "start": 130.853,
+          "end": 131.353,
+          "score": 0.82
+        },
+        {
+          "word": "Alexander",
+          "start": 131.433,
+          "end": 131.813,
+          "score": 0.869
+        },
+        {
+          "word": "Graham",
+          "start": 131.853,
+          "end": 132.094,
+          "score": 0.822
+        },
+        {
+          "word": "Bell",
+          "start": 132.114,
+          "end": 132.354,
+          "score": 0.92
+        },
+        {
+          "word": "helped",
+          "start": 132.674,
+          "end": 132.894,
+          "score": 0.839
+        },
+        {
+          "word": "develop",
+          "start": 132.974,
+          "end": 133.215,
+          "score": 0.856
+        },
+        {
+          "word": "the",
+          "start": 133.235,
+          "end": 133.315,
+          "score": 0.833
+        },
+        {
+          "word": "telephone,",
+          "start": 133.335,
+          "end": 133.675,
+          "score": 0.856
+        },
+        {
+          "word": "connecting",
+          "start": 133.975,
+          "end": 134.256,
+          "score": 0.894
+        },
+        {
+          "word": "people",
+          "start": 134.296,
+          "end": 134.496,
+          "score": 0.897
+        },
+        {
+          "word": "across",
+          "start": 134.536,
+          "end": 134.796,
+          "score": 0.806
+        },
+        {
+          "word": "continents.",
+          "start": 134.836,
+          "end": 135.196,
+          "score": 0.89
+        }
+      ],
+      "avg_logprob": -0.06193942698288937
+    },
+    {
+      "start": 135.917,
+      "end": 138.6,
+      "text": "In America, Elisha Otis developed the safety elevator.",
+      "words": [
+        {
+          "word": "In",
+          "start": 135.917,
+          "end": 135.977,
+          "score": 0.773
+        },
+        {
+          "word": "America,",
+          "start": 135.997,
+          "end": 136.337,
+          "score": 0.909
+        },
+        {
+          "word": "Elisha",
+          "start": 136.638,
+          "end": 136.998,
+          "score": 0.877
+        },
+        {
+          "word": "Otis",
+          "start": 137.078,
+          "end": 137.378,
+          "score": 0.81
+        },
+        {
+          "word": "developed",
+          "start": 137.418,
+          "end": 137.759,
+          "score": 0.71
+        },
+        {
+          "word": "the",
+          "start": 137.819,
+          "end": 137.919,
+          "score": 0.741
+        },
+        {
+          "word": "safety",
+          "start": 137.939,
+          "end": 138.219,
+          "score": 0.835
+        },
+        {
+          "word": "elevator.",
+          "start": 138.259,
+          "end": 138.6,
+          "score": 0.916
+        }
+      ],
+      "avg_logprob": -0.06193942698288937
+    },
+    {
+      "start": 139.16,
+      "end": 141.282,
+      "text": "Willis Carrier pioneered modern air conditioning.",
+      "words": [
+        {
+          "word": "Willis",
+          "start": 139.16,
+          "end": 139.42,
+          "score": 0.876
+        },
+        {
+          "word": "Carrier",
+          "start": 139.44,
+          "end": 139.761,
+          "score": 0.935
+        },
+        {
+          "word": "pioneered",
+          "start": 139.961,
+          "end": 140.421,
+          "score": 0.843
+        },
+        {
+          "word": "modern",
+          "start": 140.461,
+          "end": 140.701,
+          "score": 0.767
+        },
+        {
+          "word": "air",
+          "start": 140.802,
+          "end": 140.882,
+          "score": 0.889
+        },
+        {
+          "word": "conditioning.",
+          "start": 140.922,
+          "end": 141.282,
+          "score": 0.922
+        }
+      ],
+      "avg_logprob": -0.06193942698288937
+    },
+    {
+      "start": 141.846,
+      "end": 145.452,
+      "text": " and the Wright brothers achieved powered flight, allowing humanity to conquer the skies.",
+      "words": [
+        {
+          "word": "and",
+          "start": 141.846,
+          "end": 141.926,
+          "score": 0.86
+        },
+        {
+          "word": "the",
+          "start": 141.946,
+          "end": 142.006,
+          "score": 0.995
+        },
+        {
+          "word": "Wright",
+          "start": 142.026,
+          "end": 142.187,
+          "score": 0.783
+        },
+        {
+          "word": "brothers",
+          "start": 142.207,
+          "end": 142.467,
+          "score": 0.891
+        },
+        {
+          "word": "achieved",
+          "start": 142.587,
+          "end": 142.868,
+          "score": 0.831
+        },
+        {
+          "word": "powered",
+          "start": 142.908,
+          "end": 143.168,
+          "score": 0.787
+        },
+        {
+          "word": "flight,",
+          "start": 143.208,
+          "end": 143.449,
+          "score": 0.912
+        },
+        {
+          "word": "allowing",
+          "start": 143.849,
+          "end": 144.11,
+          "score": 0.959
+        },
+        {
+          "word": "humanity",
+          "start": 144.15,
+          "end": 144.551,
+          "score": 0.863
+        },
+        {
+          "word": "to",
+          "start": 144.651,
+          "end": 144.731,
+          "score": 0.75
+        },
+        {
+          "word": "conquer",
+          "start": 144.771,
+          "end": 145.011,
+          "score": 0.754
+        },
+        {
+          "word": "the",
+          "start": 145.052,
+          "end": 145.112,
+          "score": 0.999
+        },
+        {
+          "word": "skies.",
+          "start": 145.152,
+          "end": 145.452,
+          "score": 0.943
+        }
+      ],
+      "avg_logprob": -0.07529627592837224
+    },
+    {
+      "start": 146.093,
+      "end": 149.74,
+      "text": "In a little over a century, flight went from an experiment to a way to cross oceans.",
+      "words": [
+        {
+          "word": "In",
+          "start": 146.093,
+          "end": 146.133,
+          "score": 1.0
+        },
+        {
+          "word": "a",
+          "start": 146.173,
+          "end": 146.193,
+          "score": 0.985
+        },
+        {
+          "word": "little",
+          "start": 146.213,
+          "end": 146.394,
+          "score": 0.835
+        },
+        {
+          "word": "over",
+          "start": 146.474,
+          "end": 146.614,
+          "score": 0.91
+        },
+        {
+          "word": "a",
+          "start": 146.654,
+          "end": 146.674,
+          "score": 0.999
+        },
+        {
+          "word": "century,",
+          "start": 146.714,
+          "end": 147.035,
+          "score": 0.98
+        },
+        {
+          "word": "flight",
+          "start": 147.255,
+          "end": 147.476,
+          "score": 0.866
+        },
+        {
+          "word": "went",
+          "start": 147.516,
+          "end": 147.656,
+          "score": 0.867
+        },
+        {
+          "word": "from",
+          "start": 147.696,
+          "end": 147.796,
+          "score": 0.883
+        },
+        {
+          "word": "an",
+          "start": 147.816,
+          "end": 147.856,
+          "score": 0.997
+        },
+        {
+          "word": "experiment",
+          "start": 147.896,
+          "end": 148.357,
+          "score": 0.786
+        },
+        {
+          "word": "to",
+          "start": 148.638,
+          "end": 148.738,
+          "score": 0.843
+        },
+        {
+          "word": "a",
+          "start": 148.778,
+          "end": 148.798,
+          "score": 0.996
+        },
+        {
+          "word": "way",
+          "start": 148.838,
+          "end": 148.998,
+          "score": 0.932
+        },
+        {
+          "word": "to",
+          "start": 149.038,
+          "end": 149.098,
+          "score": 1.0
+        },
+        {
+          "word": "cross",
+          "start": 149.138,
+          "end": 149.339,
+          "score": 0.82
+        },
+        {
+          "word": "oceans.",
+          "start": 149.459,
+          "end": 149.74,
+          "score": 0.928
+        }
+      ],
+      "avg_logprob": -0.07529627592837224
+    },
+    {
+      "start": 150.16,
+      "end": 150.641,
+      "text": "Look around you.",
+      "words": [
+        {
+          "word": "Look",
+          "start": 150.16,
+          "end": 150.28,
+          "score": 0.875
+        },
+        {
+          "word": "around",
+          "start": 150.321,
+          "end": 150.501,
+          "score": 0.962
+        },
+        {
+          "word": "you.",
+          "start": 150.541,
+          "end": 150.641,
+          "score": 0.992
+        }
+      ],
+      "avg_logprob": -0.07529627592837224
+    },
+    {
+      "start": 151.122,
+      "end": 153.306,
+      "text": "Almost everything you use has began with someone's curiosity.",
+      "words": [
+        {
+          "word": "Almost",
+          "start": 151.122,
+          "end": 151.362,
+          "score": 0.815
+        },
+        {
+          "word": "everything",
+          "start": 151.442,
+          "end": 151.723,
+          "score": 0.839
+        },
+        {
+          "word": "you",
+          "start": 151.743,
+          "end": 151.863,
+          "score": 0.909
+        },
+        {
+          "word": "use",
+          "start": 151.943,
+          "end": 152.063,
+          "score": 0.856
+        },
+        {
+          "word": "has",
+          "start": 152.084,
+          "end": 152.144,
+          "score": 0.334
+        },
+        {
+          "word": "began",
+          "start": 152.184,
+          "end": 152.364,
+          "score": 0.906
+        },
+        {
+          "word": "with",
+          "start": 152.404,
+          "end": 152.504,
+          "score": 0.875
+        },
+        {
+          "word": "someone's",
+          "start": 152.524,
+          "end": 152.785,
+          "score": 0.89
+        },
+        {
+          "word": "curiosity.",
+          "start": 152.825,
+          "end": 153.306,
+          "score": 0.882
+        }
+      ],
+      "avg_logprob": -0.07529627592837224
+    },
+    {
+      "start": 153.766,
+      "end": 154.107,
+      "text": "Who knows?",
+      "words": [
+        {
+          "word": "Who",
+          "start": 153.766,
+          "end": 153.847,
+          "score": 0.969
+        },
+        {
+          "word": "knows?",
+          "start": 153.887,
+          "end": 154.107,
+          "score": 0.85
+        }
+      ],
+      "avg_logprob": -0.07529627592837224
+    },
+    {
+      "start": 154.508,
+      "end": 155.81,
+      "text": "The next great inventor could be you.",
+      "words": [
+        {
+          "word": "The",
+          "start": 154.508,
+          "end": 154.588,
+          "score": 0.841
+        },
+        {
+          "word": "next",
+          "start": 154.608,
+          "end": 154.788,
+          "score": 0.806
+        },
+        {
+          "word": "great",
+          "start": 154.848,
+          "end": 155.009,
+          "score": 0.849
+        },
+        {
+          "word": "inventor",
+          "start": 155.029,
+          "end": 155.349,
+          "score": 0.823
+        },
+        {
+          "word": "could",
+          "start": 155.389,
+          "end": 155.509,
+          "score": 0.9
+        },
+        {
+          "word": "be",
+          "start": 155.529,
+          "end": 155.61,
+          "score": 0.706
+        },
+        {
+          "word": "you.",
+          "start": 155.65,
+          "end": 155.81,
+          "score": 0.988
+        }
+      ],
+      "avg_logprob": -0.07529627592837224
+    }
+  ]
+}
