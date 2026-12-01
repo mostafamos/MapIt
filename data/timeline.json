@@ -1,0 +1,344 @@
+{
+  "fps": 30,
+  "duration_seconds": 88.6538125,
+  "total_frames": 2660,
+  "intro_end_frame": 214,
+  "outro_start_frame": 2542,
+  "locations": [
+    {
+      "location_id": "siwa",
+      "travel_start_frame": 199,
+      "city_frame": 235,
+      "food_frame": 253,
+      "food_end_frame": 283,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "matruh",
+      "travel_start_frame": 263,
+      "city_frame": 299,
+      "food_frame": 342,
+      "food_end_frame": 388,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "alexandria",
+      "travel_start_frame": 392,
+      "city_frame": 428,
+      "food_frame": 466,
+      "food_end_frame": 516,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "tanta",
+      "travel_start_frame": 534,
+      "city_frame": 570,
+      "food_frame": 610,
+      "food_end_frame": 657,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "shebin",
+      "travel_start_frame": 630,
+      "city_frame": 666,
+      "food_frame": 726,
+      "food_end_frame": 782,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "nabaruh",
+      "travel_start_frame": 755,
+      "city_frame": 791,
+      "food_frame": 856,
+      "food_end_frame": 893,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "damietta",
+      "travel_start_frame": 885,
+      "city_frame": 921,
+      "food_frame": 970,
+      "food_end_frame": 1008,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "port-said",
+      "travel_start_frame": 981,
+      "city_frame": 1017,
+      "food_frame": 1064,
+      "food_end_frame": 1100,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_recognition_variant",
+      "resolved": true
+    },
+    {
+      "location_id": "ismailia",
+      "travel_start_frame": 1119,
+      "city_frame": 1155,
+      "food_frame": 1205,
+      "food_end_frame": 1236,
+      "city_method": "aligned_words",
+      "food_method": "aligned_recognition_variant",
+      "resolved": true
+    },
+    {
+      "location_id": "suez",
+      "travel_start_frame": 1206,
+      "city_frame": 1242,
+      "food_frame": 1288,
+      "food_end_frame": 1342,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "cairo",
+      "travel_start_frame": 1369,
+      "city_frame": 1405,
+      "food_frame": 1448,
+      "food_end_frame": 1480,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "faiyum",
+      "travel_start_frame": 1451,
+      "city_frame": 1487,
+      "food_frame": 1554,
+      "food_end_frame": 1585,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "minya",
+      "travel_start_frame": 1609,
+      "city_frame": 1645,
+      "food_frame": 1685,
+      "food_end_frame": 1723,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "asyut",
+      "travel_start_frame": 1696,
+      "city_frame": 1732,
+      "food_frame": 1772,
+      "food_end_frame": 1807,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "sohag",
+      "travel_start_frame": 1781,
+      "city_frame": 1817,
+      "food_frame": 1861,
+      "food_end_frame": 1914,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "qena",
+      "travel_start_frame": 1929,
+      "city_frame": 1965,
+      "food_frame": 1986,
+      "food_end_frame": 2040,
+      "city_method": "aligned_recognition_variant",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "luxor",
+      "travel_start_frame": 2011,
+      "city_frame": 2047,
+      "food_frame": 2109,
+      "food_end_frame": 2155,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    },
+    {
+      "location_id": "aswan",
+      "travel_start_frame": 2128,
+      "city_frame": 2164,
+      "food_frame": 2208,
+      "food_end_frame": 2245,
+      "city_method": "aligned_words",
+      "food_method": "aligned_recognition_variant",
+      "resolved": true
+    },
+    {
+      "location_id": "hurghada",
+      "travel_start_frame": 2280,
+      "city_frame": 2316,
+      "food_frame": 2361,
+      "food_end_frame": 2395,
+      "city_method": "aligned_words",
+      "food_method": "aligned_recognition_variant",
+      "resolved": true
+    },
+    {
+      "location_id": "sharm",
+      "travel_start_frame": 2383,
+      "city_frame": 2419,
+      "food_frame": 2494,
+      "food_end_frame": 2542,
+      "city_method": "aligned_words",
+      "food_method": "aligned_words",
+      "resolved": true
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "intro",
+      "text": "لو مصر كلها منيو، هتطلب إيه؟ تعالى نلف على خريطة الأكل من الواحة للبحر.",
+      "start_frame": 3,
+      "end_frame": 214
+    },
+    {
+      "id": "siwa",
+      "text": "نبدأ في سيوة مع البلح.",
+      "start_frame": 219,
+      "end_frame": 280
+    },
+    {
+      "id": "matruh",
+      "text": "ونطلع لمرسى مطروح عشان اللب الأبيض.",
+      "start_frame": 283,
+      "end_frame": 385
+    },
+    {
+      "id": "alexandria",
+      "text": "وعلى الساحل، في الإسكندرية، السمك المشوي.",
+      "start_frame": 388,
+      "end_frame": 513
+    },
+    {
+      "id": "tanta",
+      "text": "وندخل الدلتا. في طنطا هنلاقي حلاوة المولد.",
+      "start_frame": 516,
+      "end_frame": 654
+    },
+    {
+      "id": "shebin",
+      "text": "وفي شبين الكوم بالمنوفية، البط المحمر.",
+      "start_frame": 657,
+      "end_frame": 779
+    },
+    {
+      "id": "nabaruh",
+      "text": "وفي نبروه بالدقهلية، دور الفسيخ.",
+      "start_frame": 782,
+      "end_frame": 872
+    },
+    {
+      "id": "damietta",
+      "text": "ومن هناك على دمياط، نحلّي مع المشبك.",
+      "start_frame": 893,
+      "end_frame": 1004
+    },
+    {
+      "id": "port-said",
+      "text": "وفي بورسعيد نجرّب الكابوريا.",
+      "start_frame": 1008,
+      "end_frame": 1096
+    },
+    {
+      "id": "ismailia",
+      "text": "ونمشي مع القناة. في الإسماعيلية هنلاقي المانجا.",
+      "start_frame": 1100,
+      "end_frame": 1232
+    },
+    {
+      "id": "suez",
+      "text": "وفي السويس نستنى صيادية السمك.",
+      "start_frame": 1236,
+      "end_frame": 1338
+    },
+    {
+      "id": "cairo",
+      "text": "ونرجع ناحية النيل. في القاهرة ناكل الكشري.",
+      "start_frame": 1342,
+      "end_frame": 1476
+    },
+    {
+      "id": "faiyum",
+      "text": "وفي الفيوم، الخريطة اختارت البيض.",
+      "start_frame": 1480,
+      "end_frame": 1581
+    },
+    {
+      "id": "minya",
+      "text": "ونكمل للصعيد. في المنيا هنلاقي البطاطس.",
+      "start_frame": 1585,
+      "end_frame": 1719
+    },
+    {
+      "id": "asyut",
+      "text": "وفي أسيوط ندوق الرمان.",
+      "start_frame": 1723,
+      "end_frame": 1804
+    },
+    {
+      "id": "sohag",
+      "text": "وفي سوهاج نقف عند الكشك الصعيدي.",
+      "start_frame": 1807,
+      "end_frame": 1909
+    },
+    {
+      "id": "qena",
+      "text": "وعند انحناءة النيل في قنا، العسل الأسود.",
+      "start_frame": 1914,
+      "end_frame": 2037
+    },
+    {
+      "id": "luxor",
+      "text": "وفي الأقصر ناخد رغيف من العيش الشمسي.",
+      "start_frame": 2040,
+      "end_frame": 2151
+    },
+    {
+      "id": "aswan",
+      "text": "وفي أسوان نشرب الكركديه.",
+      "start_frame": 2155,
+      "end_frame": 2241
+    },
+    {
+      "id": "hurghada",
+      "text": "ونعدي للبحر الأحمر. في الغردقة هنلاقي الجمبري.",
+      "start_frame": 2245,
+      "end_frame": 2391
+    },
+    {
+      "id": "sharm",
+      "text": "ونختم في شرم الشيخ بجنوب سينا، مع الزرب البدوي.",
+      "start_frame": 2395,
+      "end_frame": 2538
+    },
+    {
+      "id": "outro",
+      "text": "من كل المحطات دي، تختار تدوق إيه الأول؟",
+      "start_frame": 2542,
+      "end_frame": 2653
+    }
+  ],
+  "review": []
+}

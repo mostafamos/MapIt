@@ -1,0 +1,152 @@
+[
+  {
+    "id": "intro",
+    "location_id": null,
+    "text": "لو مصر كلها منيو، هتطلب إيه؟ تعالى نلف على خريطة الأكل من الواحة للبحر."
+  },
+  {
+    "id": "siwa",
+    "location_id": "siwa",
+    "text": "نبدأ في سيوة مع البلح.",
+    "city_trigger": "سيوة",
+    "food_trigger": "البلح"
+  },
+  {
+    "id": "matruh",
+    "location_id": "matruh",
+    "text": "ونطلع لمرسى مطروح عشان اللب الأبيض.",
+    "city_trigger": "لمرسى مطروح",
+    "food_trigger": "اللب الأبيض"
+  },
+  {
+    "id": "alexandria",
+    "location_id": "alexandria",
+    "text": "وعلى الساحل، في الإسكندرية، السمك المشوي.",
+    "city_trigger": "الإسكندرية",
+    "food_trigger": "السمك المشوي"
+  },
+  {
+    "id": "tanta",
+    "location_id": "tanta",
+    "text": "وندخل الدلتا. في طنطا هنلاقي حلاوة المولد.",
+    "city_trigger": "طنطا",
+    "food_trigger": "حلاوة المولد"
+  },
+  {
+    "id": "shebin",
+    "location_id": "shebin",
+    "text": "وفي شبين الكوم بالمنوفية، البط المحمر.",
+    "city_trigger": "شبين الكوم",
+    "food_trigger": "البط المحمر"
+  },
+  {
+    "id": "nabaruh",
+    "location_id": "nabaruh",
+    "text": "وفي نبروه بالدقهلية، دور الفسيخ.",
+    "city_trigger": "نبروه",
+    "food_trigger": "الفسيخ"
+  },
+  {
+    "id": "damietta",
+    "location_id": "damietta",
+    "text": "ومن هناك على دمياط، نحلّي مع المشبك.",
+    "city_trigger": "دمياط",
+    "food_trigger": "المشبك"
+  },
+  {
+    "id": "port-said",
+    "location_id": "port-said",
+    "text": "وفي بورسعيد نجرّب الكابوريا.",
+    "city_trigger": "بورسعيد",
+    "food_trigger": "الكابوريا"
+  },
+  {
+    "id": "ismailia",
+    "location_id": "ismailia",
+    "text": "ونمشي مع القناة. في الإسماعيلية هنلاقي المانجا.",
+    "city_trigger": "الإسماعيلية",
+    "food_trigger": "المانجا"
+  },
+  {
+    "id": "suez",
+    "location_id": "suez",
+    "text": "وفي السويس نستنى صيادية السمك.",
+    "city_trigger": "السويس",
+    "food_trigger": "صيادية السمك"
+  },
+  {
+    "id": "cairo",
+    "location_id": "cairo",
+    "text": "ونرجع ناحية النيل. في القاهرة ناكل الكشري.",
+    "city_trigger": "القاهرة",
+    "food_trigger": "الكشري"
+  },
+  {
+    "id": "faiyum",
+    "location_id": "faiyum",
+    "text": "وفي الفيوم، الخريطة اختارت البيض.",
+    "city_trigger": "الفيوم",
+    "food_trigger": "البيض"
+  },
+  {
+    "id": "minya",
+    "location_id": "minya",
+    "text": "ونكمل للصعيد. في المنيا هنلاقي البطاطس.",
+    "city_trigger": "المنيا",
+    "food_trigger": "البطاطس"
+  },
+  {
+    "id": "asyut",
+    "location_id": "asyut",
+    "text": "وفي أسيوط ندوق الرمان.",
+    "city_trigger": "أسيوط",
+    "food_trigger": "الرمان"
+  },
+  {
+    "id": "sohag",
+    "location_id": "sohag",
+    "text": "وفي سوهاج نقف عند الكشك الصعيدي.",
+    "city_trigger": "سوهاج",
+    "food_trigger": "الكشك الصعيدي"
+  },
+  {
+    "id": "qena",
+    "location_id": "qena",
+    "text": "وعند انحناءة النيل في قنا، العسل الأسود.",
+    "city_trigger": "قنا",
+    "food_trigger": "العسل الأسود"
+  },
+  {
+    "id": "luxor",
+    "location_id": "luxor",
+    "text": "وفي الأقصر ناخد رغيف من العيش الشمسي.",
+    "city_trigger": "الأقصر",
+    "food_trigger": "العيش الشمسي"
+  },
+  {
+    "id": "aswan",
+    "location_id": "aswan",
+    "text": "وفي أسوان نشرب الكركديه.",
+    "city_trigger": "أسوان",
+    "food_trigger": "الكركديه"
+  },
+  {
+    "id": "hurghada",
+    "location_id": "hurghada",
+    "text": "ونعدي للبحر الأحمر. في الغردقة هنلاقي الجمبري.",
+    "city_trigger": "الغردقة",
+    "food_trigger": "الجمبري"
+  },
+  {
+    "id": "sharm",
+    "location_id": "sharm",
+    "text": "ونختم في شرم الشيخ بجنوب سينا، مع الزرب البدوي.",
+    "city_trigger": "شرم الشيخ",
+    "food_trigger": "الزرب البدوي"
+  },
+  {
+    "id": "outro",
+    "location_id": null,
+    "text": "من كل المحطات دي، تختار تدوق إيه الأول؟"
+  }
+]

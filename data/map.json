@@ -1,0 +1,9 @@
+{
+  "title": "خريطة الأكل في مصر",
+  "subtitle": "كل مدينة مشهورة بإيه؟",
+  "country_numeric_id": "818",
+  "space": {"longitude": 12.5, "latitude": 19, "altitude": 18000000},
+  "overview": {"longitude": 30.4, "latitude": 26.65, "altitude": 1950000},
+  "reference_image": "examples/egypt/infographic.jpg",
+  "recognition_variants": "egypt_example"
+}
