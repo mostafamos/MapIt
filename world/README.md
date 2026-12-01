@@ -4,6 +4,10 @@
 
 The project includes the [narration script](narration/narration.txt), [invention and credit data](data/inventions.json), [audio-derived timeline](data/timeline.json), [source infographic](source/infographic.png), and [crop review sheet](deliverables/artwork-review.png).
 
+## Revised video
+
+[Download the revised MP4](deliverables/The-Inventions-That-Built-Our-World-v2.mp4) with Git LFS. This 2:35.40 edition keeps all 30 inventions, uses the new narration at its recorded speed, and adds zoom-and-lasso map moves and separate image panels. [Image credits](deliverables/image-credits-v2.md)
+
 ## Rebuild
 
 Install the project dependencies from the repository root with `npm ci`. The render scripts use Node.js, Chromium, and FFmpeg. The map preparation scripts use Python, Pillow, and NumPy. WhisperX is needed only to realign new narration. The recorded master and Esri map plates are local render inputs.
