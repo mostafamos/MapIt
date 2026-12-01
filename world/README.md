@@ -8,6 +8,10 @@ The project includes the [narration script](narration/narration.txt), [invention
 
 [Download the revised MP4](deliverables/The-Inventions-That-Built-Our-World-v2.mp4) with Git LFS. This 2:35.40 edition keeps all 30 inventions, uses the new narration at its recorded speed, and adds zoom-and-lasso map moves and separate image panels. [Image credits](deliverables/image-credits-v2.md)
 
+## 3D globe edition
+
+[Download the latest MP4](deliverables/The-Inventions-That-Built-Our-World-v3.mp4). All 15 country changes use 3D globe flights. The video runs 2:35.40 at 1080 × 1920 and 30 FPS. [Image credits](deliverables/image-credits-v2.md)
+
 ## Rebuild
 
 Install the project dependencies from the repository root with `npm ci`. The render scripts use Node.js, Chromium, and FFmpeg. The map preparation scripts use Python, Pillow, and NumPy. WhisperX is needed only to realign new narration. The recorded master and Esri map plates are local render inputs.

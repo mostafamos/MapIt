@@ -1,3 +1,4 @@
 examples/egypt/final_video.mp4 filter=lfs diff=lfs merge=lfs -text
 world/deliverables/The-Inventions-That-Built-Our-World.mp4 filter=lfs diff=lfs merge=lfs -text
 world/deliverables/The-Inventions-That-Built-Our-World-v2.mp4 filter=lfs diff=lfs merge=lfs -text
+world/deliverables/The-Inventions-That-Built-Our-World-v3.mp4 filter=lfs diff=lfs merge=lfs -text
