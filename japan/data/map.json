@@ -1,0 +1,18 @@
+{
+  "title": "日本のご当地グルメ地図",
+  "subtitle": "北から南へ、二十五の味めぐり",
+  "country_numeric_id": "392",
+  "language": "ja",
+  "space": {
+    "longitude": 140.25,
+    "latitude": 34.5,
+    "altitude": 18000000
+  },
+  "overview": {
+    "longitude": 135.5,
+    "latitude": 35.3,
+    "altitude": 3400000
+  },
+  "audio_file": "input/narration.wav",
+  "reference_image": "source/infographic.png"
+}

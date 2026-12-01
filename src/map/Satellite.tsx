@@ -4,12 +4,14 @@ import {
   ImageryLayer, Math as CesiumMath, SceneTransforms, Viewer,
 } from "cesium";
 import { staticFile, useDelayRender } from "remotion";
+import map from "@mapit-data/map.json";
 import type { Pose } from "../scenes/journey";
 import { journey } from "../scenes/journey";
 
 export type Point = { x: number; y: number };
 type Boundary = number[][][];
 
+const japanese = "language" in map && map.language === "ja";
 const coordinates = journey.map(({ location }) => Cartesian3.fromDegrees(location.longitude, location.latitude));
 
 export function Satellite({ pose, setPoints, imageryUrl, mapResolution }: {
@@ -83,6 +85,7 @@ export function Satellite({ pose, setPoints, imageryUrl, mapResolution }: {
       continueRender(initializationLock.current);
       initializationLock.current = undefined;
     }
+    if (japanese) viewer.entities.show = pose.altitude >= 700_000;
     viewer.camera.setView({
       destination: Cartesian3.fromDegrees(pose.longitude, pose.latitude, pose.altitude),
       orientation: {heading: 0, pitch: CesiumMath.toRadians(-90), roll: 0},

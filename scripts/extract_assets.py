@@ -1,12 +1,13 @@
 """Export food cutouts traced on the supplied Egyptian food infographic."""
 import argparse
 import json
+import os
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / os.environ.get("MAPIT_PROJECT", ".")
 
 
 def main():
@@ -26,7 +27,7 @@ def main():
     if set(outlines) != {location["id"] for location in locations}:
         raise ValueError("Food outlines and locations must have matching IDs.")
 
-    sheet = Image.new("RGB", (1000, 850), "#202a35")
+    sheet = Image.new("RGB", (1000, ((len(locations) + 3) // 4) * 170), "#202a35")
     sheet_draw = ImageDraw.Draw(sheet)
     font = ImageFont.load_default(size=15)
     for index, location in enumerate(locations):

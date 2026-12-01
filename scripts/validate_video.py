@@ -1,10 +1,11 @@
 """Check a documentary render against the audio-derived master timeline."""
 import argparse
 import json
+import os
 import subprocess
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / os.environ.get("MAPIT_PROJECT", ".")
 
 
 def main():
@@ -18,14 +19,16 @@ def main():
     ], text=True))
     video = next(stream for stream in info["streams"] if stream["codec_type"] == "video")
     audio = next(stream for stream in info["streams"] if stream["codec_type"] == "audio")
-    width, height, fps = (540, 960, 10) if args.preview else (1080, 1920, 30)
+    map_profile = json.loads((ROOT / "data/map.json").read_text())
+    step = (5 if map_profile.get("language") == "ja" else 3) if args.preview else 1
+    width, height, fps = (540, 960, 30 // step) if args.preview else (1080, 1920, 30)
     assert (video["width"], video["height"], video["r_frame_rate"]) == (width, height, f"{fps}/1")
     assert video["codec_name"] == "h264" and audio["codec_name"] == "aac"
-    expected_frames = (timeline["total_frames"] + 2) // 3 if args.preview else timeline["total_frames"]
+    expected_frames = (timeline["total_frames"] + step - 1) // step
     assert int(video["nb_frames"]) == expected_frames, video["nb_frames"]
     duration = timeline["duration_seconds"]
     for stream in (video, audio):
-        assert abs(float(stream["duration"]) - duration) < 0.13, stream["duration"]
+        assert abs(float(stream["duration"]) - duration) < max(0.13, step / 30 + 0.01), stream["duration"]
 
     scan = subprocess.run([
         "ffmpeg", "-hide_banner", "-nostats", "-i", str(args.video),

@@ -1,6 +1,6 @@
-import locations from "../../data/locations.json";
-import timeline from "../../data/timeline.json";
-import map from "../../data/map.json";
+import locations from "@mapit-data/locations.json";
+import timeline from "@mapit-data/timeline.json";
+import map from "@mapit-data/map.json";
 
 export type Pose = { longitude: number; latitude: number; altitude: number };
 
@@ -23,6 +23,7 @@ export const journey = timeline.locations.map((cue, i) => {
 });
 
 const {overview, space} = map;
+const japanese = "language" in map && map.language === "ja";
 export const progress = (frame: number, start: number, end: number) =>
   Math.max(0, Math.min(1, (frame - start) / Math.max(1, end - start)));
 const ease = (t: number) => t * t * (3 - 2 * t);
@@ -46,12 +47,12 @@ export function sceneAt(frame: number) {
   let pose = active?.pose ?? overview;
 
   if (outro) {
-    pose = flight(journey.at(-1)!.pose, overview, progress(frame, timeline.outro_start_frame, timeline.total_frames - 26));
+    pose = flight(journey.at(-1)!.pose, overview, progress(frame, timeline.outro_start_frame, japanese ? timeline.outro_start_frame + 132 : timeline.total_frames - 26));
   } else if (next && frame >= next.travelStart) {
     const distance = Math.hypot(pose.longitude - next.pose.longitude, pose.latitude - next.pose.latitude);
     pose = flight(pose, next.pose, progress(frame, next.travelStart, next.cue.city_frame), distance * 35_000);
   } else if (!active) {
-    pose = flight(space, overview, progress(frame, 0, journey[0].travelStart - 25));
+    pose = flight(space, overview, progress(frame, 0, japanese ? Math.min(156, journey[0].travelStart - 25) : journey[0].travelStart - 25));
   }
 
   return { pose, active, next, outro, intro: frame < timeline.intro_end_frame };

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "hokkaido",
+    "city_ar": "北海道",
+    "city_en": "Sapporo",
+    "food_ar": "ジンギスカン",
+    "latitude": 43.06667,
+    "longitude": 141.35,
+    "coordinate_source": "https://www.geonames.org/2128295",
+    "camera": {
+      "altitude_m": 90000
+    },
+    "food_image_path": "assets/foods/hokkaido.png",
+    "city_audio_trigger": "北海道",
+    "food_audio_trigger": "ジンギスカン",
+    "narration_segment_id": "hokkaido",
+    "source_image_verified": true
+  },
+  {
+    "id": "aomori",
+    "city_ar": "青森県",
+    "city_en": "Aomori",
+    "food_ar": "りんご",
+    "latitude": 40.81667,
+    "longitude": 140.73333,
+    "coordinate_source": "https://www.geonames.org/2130658",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/aomori.png",
+    "city_audio_trigger": "青森県",
+    "food_audio_trigger": "りんご",
+    "narration_segment_id": "aomori",
+    "source_image_verified": true
+  },
+  {
+    "id": "iwate",
+    "city_ar": "岩手県",
+    "city_en": "Morioka",
+    "food_ar": "わんこそば",
+    "latitude": 39.7,
+    "longitude": 141.15,
+    "coordinate_source": "https://www.geonames.org/2111834",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/iwate.png",
+    "city_audio_trigger": "岩手県",
+    "food_audio_trigger": "わんこそば",
+    "narration_segment_id": "iwate",
+    "source_image_verified": true
+  },
+  {
+    "id": "akita",
+    "city_ar": "秋田県",
+    "city_en": "Akita",
+    "food_ar": "きりたんぽ鍋",
+    "latitude": 39.71667,
+    "longitude": 140.11667,
+    "coordinate_source": "https://www.geonames.org/2113126",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/akita.png",
+    "city_audio_trigger": "秋田県",
+    "food_audio_trigger": "きりたんぽ鍋",
+    "narration_segment_id": "akita",
+    "source_image_verified": true
+  },
+  {
+    "id": "yamagata",
+    "city_ar": "山形県",
+    "city_en": "Yamagata",
+    "food_ar": "芋煮",
+    "latitude": 38.23333,
+    "longitude": 140.36667,
+    "coordinate_source": "https://www.geonames.org/2110556",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/yamagata.png",
+    "city_audio_trigger": "山形県",
+    "food_audio_trigger": "芋煮",
+    "narration_segment_id": "yamagata",
+    "source_image_verified": true
+  },
+  {
+    "id": "miyagi",
+    "city_ar": "宮城県",
+    "city_en": "Sendai",
+    "food_ar": "牛たん",
+    "latitude": 38.26667,
+    "longitude": 140.86667,
+    "coordinate_source": "https://www.geonames.org/2111149",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/miyagi.png",
+    "city_audio_trigger": "宮城県",
+    "food_audio_trigger": "牛たん",
+    "narration_segment_id": "miyagi",
+    "source_image_verified": true
+  },
+  {
+    "id": "niigata",
+    "city_ar": "新潟県",
+    "city_en": "Niigata",
+    "food_ar": "コシヒカリ",
+    "latitude": 37.92259,
+    "longitude": 139.04125,
+    "coordinate_source": "https://www.geonames.org/1855431",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/niigata.png",
+    "city_audio_trigger": "新潟県",
+    "food_audio_trigger": "コシヒカリ",
+    "narration_segment_id": "niigata",
+    "source_image_verified": true
+  },
+  {
+    "id": "ishikawa",
+    "city_ar": "石川県",
+    "city_en": "Kanazawa",
+    "food_ar": "金沢カレー",
+    "latitude": 36.6,
+    "longitude": 136.61667,
+    "coordinate_source": "https://www.geonames.org/1860243",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/ishikawa.png",
+    "city_audio_trigger": "石川県",
+    "food_audio_trigger": "金沢カレー",
+    "narration_segment_id": "ishikawa",
+    "source_image_verified": true
+  },
+  {
+    "id": "gifu",
+    "city_ar": "岐阜県",
+    "city_en": "Takayama",
+    "food_ar": "飛騨牛",
+    "latitude": 36.13333,
+    "longitude": 137.25,
+    "coordinate_source": "https://www.geonames.org/1850892",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/gifu.png",
+    "city_audio_trigger": "岐阜県",
+    "food_audio_trigger": "飛騨牛",
+    "narration_segment_id": "gifu",
+    "source_image_verified": true
+  },
+  {
+    "id": "nagano",
+    "city_ar": "長野県",
+    "city_en": "Nagano",
+    "food_ar": "信州そば",
+    "latitude": 36.65,
+    "longitude": 138.18333,
+    "coordinate_source": "https://www.geonames.org/1856215",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/nagano.png",
+    "city_audio_trigger": "長野県",
+    "food_audio_trigger": "信州そば",
+    "narration_segment_id": "nagano",
+    "source_image_verified": true
+  },
+  {
+    "id": "tokyo",
+    "city_ar": "東京都",
+    "city_en": "Tokyo",
+    "food_ar": "江戸前寿司",
+    "latitude": 35.6895,
+    "longitude": 139.69171,
+    "coordinate_source": "https://www.geonames.org/1850147",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/tokyo.png",
+    "city_audio_trigger": "東京都",
+    "food_audio_trigger": "江戸前寿司",
+    "narration_segment_id": "tokyo",
+    "source_image_verified": true
+  },
+  {
+    "id": "kanagawa",
+    "city_ar": "神奈川県",
+    "city_en": "Yokohama",
+    "food_ar": "横浜中華街の中華料理",
+    "latitude": 35.43333,
+    "longitude": 139.65,
+    "coordinate_source": "https://www.geonames.org/1848354",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/kanagawa.png",
+    "city_audio_trigger": "神奈川県",
+    "food_audio_trigger": "横浜中華街の中華料理",
+    "narration_segment_id": "kanagawa",
+    "source_image_verified": true
+  },
+  {
+    "id": "shizuoka",
+    "city_ar": "静岡県",
+    "city_en": "Hamamatsu",
+    "food_ar": "うなぎ",
+    "latitude": 34.7,
+    "longitude": 137.73333,
+    "coordinate_source": "https://www.geonames.org/1863289",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/shizuoka.png",
+    "city_audio_trigger": "静岡県",
+    "food_audio_trigger": "うなぎ",
+    "narration_segment_id": "shizuoka",
+    "source_image_verified": true
+  },
+  {
+    "id": "aichi",
+    "city_ar": "愛知県",
+    "city_en": "Nagoya",
+    "food_ar": "ひつまぶし",
+    "latitude": 35.18147,
+    "longitude": 136.90641,
+    "coordinate_source": "https://www.geonames.org/1856057",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/aichi.png",
+    "city_audio_trigger": "愛知県",
+    "food_audio_trigger": "ひつまぶし",
+    "narration_segment_id": "aichi",
+    "source_image_verified": true
+  },
+  {
+    "id": "kyoto",
+    "city_ar": "京都府",
+    "city_en": "Kyoto",
+    "food_ar": "京料理",
+    "latitude": 35.02107,
+    "longitude": 135.75385,
+    "coordinate_source": "https://www.geonames.org/1857910",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/kyoto.png",
+    "city_audio_trigger": "京都府",
+    "food_audio_trigger": "京料理",
+    "narration_segment_id": "kyoto",
+    "source_image_verified": true
+  },
+  {
+    "id": "osaka",
+    "city_ar": "大阪府",
+    "city_en": "Osaka",
+    "food_ar": "たこ焼き",
+    "latitude": 34.69379,
+    "longitude": 135.50107,
+    "coordinate_source": "https://www.geonames.org/1853909",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/osaka.png",
+    "city_audio_trigger": "大阪府",
+    "food_audio_trigger": "たこ焼き",
+    "narration_segment_id": "osaka",
+    "source_image_verified": true
+  },
+  {
+    "id": "tottori",
+    "city_ar": "鳥取県",
+    "city_en": "Tottori",
+    "food_ar": "松葉がに",
+    "latitude": 35.5,
+    "longitude": 134.23333,
+    "coordinate_source": "https://www.geonames.org/1849892",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/tottori.png",
+    "city_audio_trigger": "鳥取県",
+    "food_audio_trigger": "松葉がに",
+    "narration_segment_id": "tottori",
+    "source_image_verified": true
+  },
+  {
+    "id": "hiroshima",
+    "city_ar": "広島県",
+    "city_en": "Hiroshima",
+    "food_ar": "お好み焼き",
+    "latitude": 34.4,
+    "longitude": 132.45,
+    "coordinate_source": "https://www.geonames.org/1862415",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/hiroshima.png",
+    "city_audio_trigger": "広島県",
+    "food_audio_trigger": "お好み焼き",
+    "narration_segment_id": "hiroshima",
+    "source_image_verified": true
+  },
+  {
+    "id": "ehime",
+    "city_ar": "愛媛県",
+    "city_en": "Matsuyama",
+    "food_ar": "みかん",
+    "latitude": 33.83916,
+    "longitude": 132.76574,
+    "coordinate_source": "https://www.geonames.org/1926099",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/ehime.png",
+    "city_audio_trigger": "愛媛県",
+    "food_audio_trigger": "みかん",
+    "narration_segment_id": "ehime",
+    "source_image_verified": true
+  },
+  {
+    "id": "kochi",
+    "city_ar": "高知県",
+    "city_en": "Kochi",
+    "food_ar": "かつおのたたき",
+    "latitude": 33.55,
+    "longitude": 133.53333,
+    "coordinate_source": "https://www.geonames.org/1859146",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/kochi.png",
+    "city_audio_trigger": "高知県",
+    "food_audio_trigger": "かつおのたたき",
+    "narration_segment_id": "kochi",
+    "source_image_verified": true
+  },
+  {
+    "id": "fukuoka",
+    "city_ar": "福岡県",
+    "city_en": "Fukuoka",
+    "food_ar": "博多ラーメン",
+    "latitude": 33.6,
+    "longitude": 130.41667,
+    "coordinate_source": "https://www.geonames.org/1863967",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/fukuoka.png",
+    "city_audio_trigger": "福岡県",
+    "food_audio_trigger": "博多ラーメン",
+    "narration_segment_id": "fukuoka",
+    "source_image_verified": true
+  },
+  {
+    "id": "nagasaki",
+    "city_ar": "長崎県",
+    "city_en": "Nagasaki",
+    "food_ar": "ちゃんぽん",
+    "latitude": 32.75,
+    "longitude": 129.88333,
+    "coordinate_source": "https://www.geonames.org/1856177",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/nagasaki.png",
+    "city_audio_trigger": "長崎県",
+    "food_audio_trigger": "ちゃんぽん",
+    "narration_segment_id": "nagasaki",
+    "source_image_verified": true
+  },
+  {
+    "id": "kumamoto",
+    "city_ar": "熊本県",
+    "city_en": "Kumamoto",
+    "food_ar": "馬刺し",
+    "latitude": 32.80589,
+    "longitude": 130.69181,
+    "coordinate_source": "https://www.geonames.org/1858421",
+    "camera": {
+      "altitude_m": 72000
+    },
+    "food_image_path": "assets/foods/kumamoto.png",
+    "city_audio_trigger": "熊本県",
+    "food_audio_trigger": "馬刺し",
+    "narration_segment_id": "kumamoto",
+    "source_image_verified": true
+  },
+  {
+    "id": "kagoshima",
+    "city_ar": "鹿児島県",
+    "city_en": "Kagoshima",
+    "food_ar": "黒豚料理",
+    "latitude": 31.56667,
+    "longitude": 130.55,
+    "coordinate_source": "https://www.geonames.org/1860827",
+    "camera": {
+      "altitude_m": 90000
+    },
+    "food_image_path": "assets/foods/kagoshima.png",
+    "city_audio_trigger": "鹿児島県",
+    "food_audio_trigger": "黒豚料理",
+    "narration_segment_id": "kagoshima",
+    "source_image_verified": true
+  },
+  {
+    "id": "okinawa",
+    "city_ar": "沖縄県",
+    "city_en": "Naha",
+    "food_ar": "ゴーヤーチャンプルー",
+    "latitude": 26.213,
+    "longitude": 127.67851,
+    "coordinate_source": "https://www.geonames.org/1856035",
+    "camera": {
+      "altitude_m": 90000
+    },
+    "food_image_path": "assets/foods/okinawa.png",
+    "city_audio_trigger": "沖縄県",
+    "food_audio_trigger": "ゴーヤーチャンプルー",
+    "narration_segment_id": "okinawa",
+    "source_image_verified": true
+  }
+]

@@ -1,7 +1,7 @@
 .venv/
 .models/
 .render-public/
-node_modules/
+node_modules
 __pycache__/
 input/
 output/

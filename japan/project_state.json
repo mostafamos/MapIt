@@ -1,8 +1,19 @@
 {
-  "state": "WAITING_FOR_AUDIO",
+  "state": "RENDERING_FINAL",
   "language": "ja",
   "source": "source/infographic.png",
   "food_entries": 25,
   "narration_parts": "data/narration_parts.json",
-  "received_audio": []
+  "received_audio": [
+    "JA-01.mp3",
+    "JA-02.mp3",
+    "JA-03.mp3",
+    "JA-04.mp3",
+    "JA-05.mp3",
+    "JA-06.mp3"
+  ],
+  "audio_duration_seconds": 158.589458,
+  "verified_cues": 25,
+  "preview_validated": true,
+  "caption_count": 50
 }

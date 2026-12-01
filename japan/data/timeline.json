@@ -1,0 +1,562 @@
+{
+  "fps": 30,
+  "duration_seconds": 158.589458,
+  "total_frames": 4758,
+  "intro_end_frame": 300,
+  "outro_start_frame": 4427,
+  "locations": [
+    {
+      "location_id": "hokkaido",
+      "travel_start_frame": 291,
+      "city_frame": 327,
+      "food_frame": 411,
+      "food_end_frame": 458,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "aomori",
+      "travel_start_frame": 465,
+      "city_frame": 501,
+      "food_frame": 583,
+      "food_end_frame": 605,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "iwate",
+      "travel_start_frame": 569,
+      "city_frame": 605,
+      "food_frame": 633,
+      "food_end_frame": 759,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "akita",
+      "travel_start_frame": 765,
+      "city_frame": 801,
+      "food_frame": 830,
+      "food_end_frame": 951,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "yamagata",
+      "travel_start_frame": 915,
+      "city_frame": 951,
+      "food_frame": 1027,
+      "food_end_frame": 1073,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "miyagi",
+      "travel_start_frame": 1073,
+      "city_frame": 1109,
+      "food_frame": 1217,
+      "food_end_frame": 1244,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "niigata",
+      "travel_start_frame": 1241,
+      "city_frame": 1277,
+      "food_frame": 1360,
+      "food_end_frame": 1396,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "ishikawa",
+      "travel_start_frame": 1395,
+      "city_frame": 1431,
+      "food_frame": 1494,
+      "food_end_frame": 1536,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "gifu",
+      "travel_start_frame": 1548,
+      "city_frame": 1584,
+      "food_frame": 1659,
+      "food_end_frame": 1693,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "nagano",
+      "travel_start_frame": 1699,
+      "city_frame": 1735,
+      "food_frame": 1802,
+      "food_end_frame": 1875,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "tokyo",
+      "travel_start_frame": 1881,
+      "city_frame": 1917,
+      "food_frame": 1995,
+      "food_end_frame": 2040,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "kanagawa",
+      "travel_start_frame": 2025,
+      "city_frame": 2061,
+      "food_frame": 2099,
+      "food_end_frame": 2244,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "shizuoka",
+      "travel_start_frame": 2251,
+      "city_frame": 2287,
+      "food_frame": 2372,
+      "food_end_frame": 2402,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "aichi",
+      "travel_start_frame": 2375,
+      "city_frame": 2411,
+      "food_frame": 2446,
+      "food_end_frame": 2598,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "kyoto",
+      "travel_start_frame": 2597,
+      "city_frame": 2633,
+      "food_frame": 2710,
+      "food_end_frame": 2745,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "osaka",
+      "travel_start_frame": 2737,
+      "city_frame": 2773,
+      "food_frame": 2832,
+      "food_end_frame": 2922,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "tottori",
+      "travel_start_frame": 2924,
+      "city_frame": 2960,
+      "food_frame": 3034,
+      "food_end_frame": 3090,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "hiroshima",
+      "travel_start_frame": 3095,
+      "city_frame": 3131,
+      "food_frame": 3207,
+      "food_end_frame": 3246,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "ehime",
+      "travel_start_frame": 3278,
+      "city_frame": 3314,
+      "food_frame": 3374,
+      "food_end_frame": 3401,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "kochi",
+      "travel_start_frame": 3405,
+      "city_frame": 3441,
+      "food_frame": 3507,
+      "food_end_frame": 3550,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "fukuoka",
+      "travel_start_frame": 3568,
+      "city_frame": 3604,
+      "food_frame": 3655,
+      "food_end_frame": 3703,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "nagasaki",
+      "travel_start_frame": 3680,
+      "city_frame": 3716,
+      "food_frame": 3781,
+      "food_end_frame": 3866,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "kumamoto",
+      "travel_start_frame": 3830,
+      "city_frame": 3866,
+      "food_frame": 3964,
+      "food_end_frame": 4029,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "kagoshima",
+      "travel_start_frame": 4049,
+      "city_frame": 4085,
+      "food_frame": 4157,
+      "food_end_frame": 4237,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    },
+    {
+      "location_id": "okinawa",
+      "travel_start_frame": 4258,
+      "city_frame": 4294,
+      "food_frame": 4334,
+      "food_end_frame": 4427,
+      "city_method": "whisperx_japanese_ctc",
+      "food_method": "whisperx_japanese_ctc",
+      "resolved": true
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "intro-0",
+      "text": "もし日本地図がメニューだったら、どこから食べてみたいですか？",
+      "start_frame": 4,
+      "end_frame": 136
+    },
+    {
+      "id": "intro-1",
+      "text": "この地図に描かれた二十五の味を、北から南へたどってみましょう。",
+      "start_frame": 136,
+      "end_frame": 300
+    },
+    {
+      "id": "hokkaido-0",
+      "text": "旅の始まりは北海道。",
+      "start_frame": 300,
+      "end_frame": 353
+    },
+    {
+      "id": "hokkaido-1",
+      "text": "まずは、野菜と一緒に焼くジンギスカンです。",
+      "start_frame": 353,
+      "end_frame": 458
+    },
+    {
+      "id": "aomori-0",
+      "text": "津軽海峡を渡って青森県へ。",
+      "start_frame": 458,
+      "end_frame": 540
+    },
+    {
+      "id": "aomori-1",
+      "text": "ここでは、みずみずしいりんごを。",
+      "start_frame": 540,
+      "end_frame": 605
+    },
+    {
+      "id": "iwate-0",
+      "text": "岩手県ではわんこそば。",
+      "start_frame": 605,
+      "end_frame": 663
+    },
+    {
+      "id": "iwate-1",
+      "text": "小さなお椀で、次々にいただきます。",
+      "start_frame": 663,
+      "end_frame": 744
+    },
+    {
+      "id": "akita-0",
+      "text": "山を越えて秋田県へ。",
+      "start_frame": 759,
+      "end_frame": 830
+    },
+    {
+      "id": "akita-1",
+      "text": "きりたんぽ鍋で、ひと息つきましょう。",
+      "start_frame": 830,
+      "end_frame": 951
+    },
+    {
+      "id": "yamagata-0",
+      "text": "山形県では、里芋の入った芋煮を味わいます。",
+      "start_frame": 951,
+      "end_frame": 1073
+    },
+    {
+      "id": "miyagi-0",
+      "text": "東へ進んで宮城県。",
+      "start_frame": 1073,
+      "end_frame": 1140
+    },
+    {
+      "id": "miyagi-1",
+      "text": "地図に描かれているのは、香ばしい牛たんです。",
+      "start_frame": 1140,
+      "end_frame": 1244
+    },
+    {
+      "id": "niigata-0",
+      "text": "日本海側の新潟県へ。",
+      "start_frame": 1244,
+      "end_frame": 1317
+    },
+    {
+      "id": "niigata-1",
+      "text": "今度は、炊きたてのコシヒカリを。",
+      "start_frame": 1317,
+      "end_frame": 1396
+    },
+    {
+      "id": "ishikawa-0",
+      "text": "海沿いに進んで石川県。",
+      "start_frame": 1396,
+      "end_frame": 1463
+    },
+    {
+      "id": "ishikawa-1",
+      "text": "濃厚なルーの金沢カレーです。",
+      "start_frame": 1463,
+      "end_frame": 1536
+    },
+    {
+      "id": "gifu-0",
+      "text": "ここから内陸へ。",
+      "start_frame": 1536,
+      "end_frame": 1584
+    },
+    {
+      "id": "gifu-1",
+      "text": "岐阜県では、きれいにサシの入った飛騨牛。",
+      "start_frame": 1584,
+      "end_frame": 1670
+    },
+    {
+      "id": "nagano-0",
+      "text": "山々を抜けて長野県。",
+      "start_frame": 1693,
+      "end_frame": 1770
+    },
+    {
+      "id": "nagano-1",
+      "text": "つるっと、信州そばをいただきます。",
+      "start_frame": 1770,
+      "end_frame": 1875
+    },
+    {
+      "id": "tokyo-0",
+      "text": "関東に入って東京都へ。",
+      "start_frame": 1875,
+      "end_frame": 1950
+    },
+    {
+      "id": "tokyo-1",
+      "text": "ここで味わうのは江戸前寿司です。",
+      "start_frame": 1950,
+      "end_frame": 2040
+    },
+    {
+      "id": "kanagawa-0",
+      "text": "お隣の神奈川県では、横浜中華街の中華料理。",
+      "start_frame": 2040,
+      "end_frame": 2193
+    },
+    {
+      "id": "kanagawa-1",
+      "text": "せいろを開けてみましょう。",
+      "start_frame": 2193,
+      "end_frame": 2244
+    },
+    {
+      "id": "shizuoka-0",
+      "text": "海沿いを西へ、静岡県。",
+      "start_frame": 2244,
+      "end_frame": 2327
+    },
+    {
+      "id": "shizuoka-1",
+      "text": "甘辛いたれで焼いたうなぎを。",
+      "start_frame": 2327,
+      "end_frame": 2402
+    },
+    {
+      "id": "aichi-0",
+      "text": "続く愛知県では、ひつまぶし。",
+      "start_frame": 2402,
+      "end_frame": 2492
+    },
+    {
+      "id": "aichi-1",
+      "text": "薬味を添えて、味の変化を楽しみます。",
+      "start_frame": 2492,
+      "end_frame": 2587
+    },
+    {
+      "id": "kyoto-0",
+      "text": "近畿に入って京都府へ。",
+      "start_frame": 2598,
+      "end_frame": 2678
+    },
+    {
+      "id": "kyoto-1",
+      "text": "季節を感じる京料理です。",
+      "start_frame": 2678,
+      "end_frame": 2745
+    },
+    {
+      "id": "osaka-0",
+      "text": "すぐ南の大阪府では、熱々のたこ焼き。",
+      "start_frame": 2745,
+      "end_frame": 2871
+    },
+    {
+      "id": "osaka-1",
+      "text": "ひと口ずつどうぞ。",
+      "start_frame": 2871,
+      "end_frame": 2922
+    },
+    {
+      "id": "tottori-0",
+      "text": "日本海に面した鳥取県へ。",
+      "start_frame": 2922,
+      "end_frame": 3006
+    },
+    {
+      "id": "tottori-1",
+      "text": "ここでは、松葉がにが待っています。",
+      "start_frame": 3006,
+      "end_frame": 3090
+    },
+    {
+      "id": "hiroshima-0",
+      "text": "瀬戸内側に出て広島県。",
+      "start_frame": 3090,
+      "end_frame": 3175
+    },
+    {
+      "id": "hiroshima-1",
+      "text": "麺も重ねたお好み焼きです。",
+      "start_frame": 3175,
+      "end_frame": 3246
+    },
+    {
+      "id": "ehime-0",
+      "text": "海を渡って四国へ。",
+      "start_frame": 3246,
+      "end_frame": 3314
+    },
+    {
+      "id": "ehime-1",
+      "text": "愛媛県では、甘酸っぱいみかんを。",
+      "start_frame": 3314,
+      "end_frame": 3401
+    },
+    {
+      "id": "kochi-0",
+      "text": "四国の南、高知県では、表面をあぶったかつおのたたきです。",
+      "start_frame": 3401,
+      "end_frame": 3541
+    },
+    {
+      "id": "fukuoka-0",
+      "text": "ここから九州へ。",
+      "start_frame": 3550,
+      "end_frame": 3604
+    },
+    {
+      "id": "fukuoka-1",
+      "text": "福岡県に着いたら、博多ラーメンを一杯。",
+      "start_frame": 3604,
+      "end_frame": 3703
+    },
+    {
+      "id": "nagasaki-0",
+      "text": "西の長崎県では、具だくさんのちゃんぽんをいただきます。",
+      "start_frame": 3703,
+      "end_frame": 3866
+    },
+    {
+      "id": "kumamoto-0",
+      "text": "熊本県で地図が紹介するのは、薄切りの馬刺しです。",
+      "start_frame": 3866,
+      "end_frame": 4029
+    },
+    {
+      "id": "kagoshima-0",
+      "text": "九州を南へ下って鹿児島県。",
+      "start_frame": 4029,
+      "end_frame": 4131
+    },
+    {
+      "id": "kagoshima-1",
+      "text": "次は、黒豚料理を味わいましょう。",
+      "start_frame": 4131,
+      "end_frame": 4237
+    },
+    {
+      "id": "okinawa-0",
+      "text": "最後は海を越えて沖縄県へ。",
+      "start_frame": 4237,
+      "end_frame": 4334
+    },
+    {
+      "id": "okinawa-1",
+      "text": "ゴーヤーチャンプルーで、旅を締めくくります。",
+      "start_frame": 4334,
+      "end_frame": 4417
+    },
+    {
+      "id": "outro-0",
+      "text": "北の大地から南の島まで、地図の上をひとめぐり。",
+      "start_frame": 4427,
+      "end_frame": 4599
+    },
+    {
+      "id": "outro-1",
+      "text": "次の旅で、あなたが最初に食べてみたいのはどの一品ですか？",
+      "start_frame": 4599,
+      "end_frame": 4744
+    }
+  ],
+  "review": []
+}

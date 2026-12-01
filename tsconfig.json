@@ -7,7 +7,14 @@
     "resolveJsonModule": true,
     "moduleResolution": "bundler",
     "module": "esnext",
-    "target": "es2023"
+    "target": "es2023",
+    "paths": {
+      "@mapit-data/*": [
+        "./data/*"
+      ]
+    }
   },
-  "include": ["src"]
+  "include": [
+    "src"
+  ]
 }

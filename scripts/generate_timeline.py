@@ -1,9 +1,10 @@
 """Build frame events from WhisperX alignment and flag uncertain timing."""
 import json
+import os
 import math
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / os.environ.get("MAPIT_PROJECT", ".")
 FPS = 30
 
 
@@ -25,8 +26,10 @@ def main():
         start = segment["start"]
         end = segment["end"]
         if start is not None and end is not None and end > start:
-            subtitles.append(dict(id=segment["id"], text=segment["text"],
-                                  start_frame=frame(start), end_frame=frame(end)))
+            captions = segment.get("captions") or [segment]
+            for caption_index, caption in enumerate(captions):
+                subtitles.append(dict(id=f"{segment['id']}-{caption_index}", text=caption["text"],
+                                      start_frame=frame(caption["start"]), end_frame=frame(caption["end"])))
         if segment["review"]:
             review.append(dict(id=segment["id"], issues=segment["review"]))
         if segment["location_id"] is None:
