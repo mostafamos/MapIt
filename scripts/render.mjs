@@ -1,4 +1,5 @@
-import { access, copyFile, cp, mkdir, readFile, unlink, writeFile } from "node:fs/promises";
+import { access, copyFile, cp, mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -68,20 +69,69 @@ if (checkIntro) {
 }
 const outputFile = join(output, mode === "final" ? "final_video.mp4" : "preview.mp4");
 const pictureFile = outputFile.replace(/\.mp4$/, ".picture.mp4");
-let lastReport = -1;
-await renderMedia({
+const renderOptions = {
   composition, serveUrl, codec: "h264", muted: true, chromiumOptions, browserExecutable, inputProps,
   scale: mode === "preview" ? 0.5 : 1,
   everyNthFrame: mode === "preview" ? (map.language === "ja" ? 5 : 3) : 1,
   concurrency: 2, timeoutInMilliseconds: 55_000,
-  outputLocation: pictureFile,
-  onProgress: ({renderedFrames}) => {
-    if (renderedFrames % 30 === 0 && renderedFrames !== lastReport) {
-      lastReport = renderedFrames;
-      console.log(`Rendered ${renderedFrames} frames`);
-    }
-  },
-});
+};
+if (map.language === "ja" && mode === "final") {
+  const fingerprint = createHash("sha256");
+  for (const path of ["data/timeline.json", "data/map.json", "data/locations.json"]) {
+    fingerprint.update(await readFile(join(project, path)));
+  }
+  for (const path of ["src/Video.tsx", "src/map/Satellite.tsx", "src/scenes/journey.ts", "scripts/render.mjs"]) {
+    fingerprint.update(await readFile(join(root, path)));
+  }
+  for (const {food_image_path: path} of locations) {
+    fingerprint.update(await readFile(join(project, path)));
+  }
+  const chunks = join(output, ".sections", fingerprint.digest("hex").slice(0, 16));
+  await mkdir(chunks, {recursive: true});
+  const sections = [];
+  for (let first = 0; first < composition.durationInFrames; first += 600) {
+    const last = Math.min(first + 599, composition.durationInFrames - 1);
+    const name = `section-${String(first).padStart(5, "0")}.mp4`;
+    const destination = join(chunks, name);
+    sections.push(`file '${name}'`);
+    try {
+      await access(destination);
+      console.log(`Reusing verified frames ${first}–${last}`);
+      continue;
+    } catch {}
+    const temporary = join(chunks, "current.mp4");
+    let reported = -1;
+    await renderMedia({
+      ...renderOptions,
+      frameRange: [first, last], outputLocation: temporary,
+      onProgress: ({renderedFrames}) => {
+        if (renderedFrames % 30 === 0 && renderedFrames !== reported) {
+          reported = renderedFrames;
+          console.log(`Rendered ${first + renderedFrames} / ${composition.durationInFrames} frames`);
+        }
+      },
+    });
+    const count = execFileSync("ffprobe", ["-v", "error", "-select_streams", "v:0",
+      "-show_entries", "stream=nb_frames", "-of", "json", temporary], {encoding: "utf8"});
+    if (Number(JSON.parse(count).streams[0]?.nb_frames) !== last - first + 1) throw new Error(`Incomplete rendered section ${name}`);
+    await rename(temporary, destination);
+  }
+  const list = join(chunks, "sections.txt");
+  await writeFile(list, sections.join("\n") + "\n");
+  execFileSync("ffmpeg", ["-hide_banner", "-v", "error", "-y", "-f", "concat",
+    "-safe", "1", "-i", list, "-map", "0:v:0", "-c:v", "copy", pictureFile], {stdio: "inherit"});
+} else {
+  let reported = -1;
+  await renderMedia({
+    ...renderOptions, outputLocation: pictureFile,
+    onProgress: ({renderedFrames}) => {
+      if (renderedFrames % 30 === 0 && renderedFrames !== reported) {
+        reported = renderedFrames;
+        console.log(`Rendered ${renderedFrames} frames`);
+      }
+    },
+  });
+}
 
 // Mux from the master file to preserve its decoded start and avoid AAC offset.
 execFileSync("ffmpeg", [

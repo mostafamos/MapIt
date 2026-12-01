@@ -1,5 +1,5 @@
 {
-  "state": "RENDERING_FINAL",
+  "state": "COMPLETE",
   "language": "ja",
   "source": "source/infographic.png",
   "food_entries": 25,
@@ -15,5 +15,15 @@
   "audio_duration_seconds": 158.589458,
   "verified_cues": 25,
   "preview_validated": true,
-  "caption_count": 50
+  "caption_count": 50,
+  "final_video": "deliverables/final_video.mp4",
+  "video_seconds": 158.6,
+  "verified_video_frames": 4758,
+  "video_fps": 30,
+  "video_resolution": [
+    1080,
+    1920
+  ],
+  "verified_food_scenes": 25,
+  "measured_audio_offset_seconds": 0
 }
