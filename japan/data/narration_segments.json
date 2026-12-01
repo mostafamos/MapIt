@@ -1,0 +1,187 @@
+[
+  {
+    "id": "intro",
+    "location_id": null,
+    "text": "もし日本地図がメニューだったら、どこから食べてみたいですか？ この地図に描かれた二十五の味を、北から南へたどってみましょう。"
+  },
+  {
+    "id": "hokkaido",
+    "location_id": "hokkaido",
+    "city_trigger": "北海道",
+    "food_trigger": "ジンギスカン",
+    "text": "旅の始まりは北海道。まずは、野菜と一緒に焼くジンギスカンです。"
+  },
+  {
+    "id": "aomori",
+    "location_id": "aomori",
+    "city_trigger": "青森県",
+    "food_trigger": "りんご",
+    "text": "津軽海峡を渡って青森県へ。ここでは、みずみずしいりんごを。"
+  },
+  {
+    "id": "iwate",
+    "location_id": "iwate",
+    "city_trigger": "岩手県",
+    "food_trigger": "わんこそば",
+    "text": "岩手県ではわんこそば。小さなお椀で、次々にいただきます。"
+  },
+  {
+    "id": "akita",
+    "location_id": "akita",
+    "city_trigger": "秋田県",
+    "food_trigger": "きりたんぽ鍋",
+    "text": "山を越えて秋田県へ。きりたんぽ鍋で、ひと息つきましょう。"
+  },
+  {
+    "id": "yamagata",
+    "location_id": "yamagata",
+    "city_trigger": "山形県",
+    "food_trigger": "芋煮",
+    "text": "山形県では、里芋の入った芋煮を味わいます。"
+  },
+  {
+    "id": "miyagi",
+    "location_id": "miyagi",
+    "city_trigger": "宮城県",
+    "food_trigger": "牛たん",
+    "text": "東へ進んで宮城県。地図に描かれているのは、香ばしい牛たんです。"
+  },
+  {
+    "id": "niigata",
+    "location_id": "niigata",
+    "city_trigger": "新潟県",
+    "food_trigger": "コシヒカリ",
+    "text": "日本海側の新潟県へ。今度は、炊きたてのコシヒカリを。"
+  },
+  {
+    "id": "ishikawa",
+    "location_id": "ishikawa",
+    "city_trigger": "石川県",
+    "food_trigger": "金沢カレー",
+    "text": "海沿いに進んで石川県。濃厚なルーの金沢カレーです。"
+  },
+  {
+    "id": "gifu",
+    "location_id": "gifu",
+    "city_trigger": "岐阜県",
+    "food_trigger": "飛騨牛",
+    "text": "ここから内陸へ。岐阜県では、きれいにサシの入った飛騨牛。"
+  },
+  {
+    "id": "nagano",
+    "location_id": "nagano",
+    "city_trigger": "長野県",
+    "food_trigger": "信州そば",
+    "text": "山々を抜けて長野県。つるっと、信州そばをいただきます。"
+  },
+  {
+    "id": "tokyo",
+    "location_id": "tokyo",
+    "city_trigger": "東京都",
+    "food_trigger": "江戸前寿司",
+    "text": "関東に入って東京都へ。ここで味わうのは江戸前寿司です。"
+  },
+  {
+    "id": "kanagawa",
+    "location_id": "kanagawa",
+    "city_trigger": "神奈川県",
+    "food_trigger": "横浜中華街の中華料理",
+    "text": "お隣の神奈川県では、横浜中華街の中華料理。せいろを開けてみましょう。"
+  },
+  {
+    "id": "shizuoka",
+    "location_id": "shizuoka",
+    "city_trigger": "静岡県",
+    "food_trigger": "うなぎ",
+    "text": "海沿いを西へ、静岡県。甘辛いたれで焼いたうなぎを。"
+  },
+  {
+    "id": "aichi",
+    "location_id": "aichi",
+    "city_trigger": "愛知県",
+    "food_trigger": "ひつまぶし",
+    "text": "続く愛知県では、ひつまぶし。薬味を添えて、味の変化を楽しみます。"
+  },
+  {
+    "id": "kyoto",
+    "location_id": "kyoto",
+    "city_trigger": "京都府",
+    "food_trigger": "京料理",
+    "text": "近畿に入って京都府へ。季節を感じる京料理です。"
+  },
+  {
+    "id": "osaka",
+    "location_id": "osaka",
+    "city_trigger": "大阪府",
+    "food_trigger": "たこ焼き",
+    "text": "すぐ南の大阪府では、熱々のたこ焼き。ひと口ずつどうぞ。"
+  },
+  {
+    "id": "tottori",
+    "location_id": "tottori",
+    "city_trigger": "鳥取県",
+    "food_trigger": "松葉がに",
+    "text": "日本海に面した鳥取県へ。ここでは、松葉がにが待っています。"
+  },
+  {
+    "id": "hiroshima",
+    "location_id": "hiroshima",
+    "city_trigger": "広島県",
+    "food_trigger": "お好み焼き",
+    "text": "瀬戸内側に出て広島県。麺も重ねたお好み焼きです。"
+  },
+  {
+    "id": "ehime",
+    "location_id": "ehime",
+    "city_trigger": "愛媛県",
+    "food_trigger": "みかん",
+    "text": "海を渡って四国へ。愛媛県では、甘酸っぱいみかんを。"
+  },
+  {
+    "id": "kochi",
+    "location_id": "kochi",
+    "city_trigger": "高知県",
+    "food_trigger": "かつおのたたき",
+    "text": "四国の南、高知県では、表面をあぶったかつおのたたきです。"
+  },
+  {
+    "id": "fukuoka",
+    "location_id": "fukuoka",
+    "city_trigger": "福岡県",
+    "food_trigger": "博多ラーメン",
+    "text": "ここから九州へ。福岡県に着いたら、博多ラーメンを一杯。"
+  },
+  {
+    "id": "nagasaki",
+    "location_id": "nagasaki",
+    "city_trigger": "長崎県",
+    "food_trigger": "ちゃんぽん",
+    "text": "西の長崎県では、具だくさんのちゃんぽんをいただきます。"
+  },
+  {
+    "id": "kumamoto",
+    "location_id": "kumamoto",
+    "city_trigger": "熊本県",
+    "food_trigger": "馬刺し",
+    "text": "熊本県で地図が紹介するのは、薄切りの馬刺しです。"
+  },
+  {
+    "id": "kagoshima",
+    "location_id": "kagoshima",
+    "city_trigger": "鹿児島県",
+    "food_trigger": "黒豚料理",
+    "text": "九州を南へ下って鹿児島県。次は、黒豚料理を味わいましょう。"
+  },
+  {
+    "id": "okinawa",
+    "location_id": "okinawa",
+    "city_trigger": "沖縄県",
+    "food_trigger": "ゴーヤーチャンプルー",
+    "text": "最後は海を越えて沖縄県へ。ゴーヤーチャンプルーで、旅を締めくくります。"
+  },
+  {
+    "id": "outro",
+    "location_id": null,
+    "text": "北の大地から南の島まで、地図の上をひとめぐり。次の旅で、あなたが最初に食べてみたいのはどの一品ですか？"
+  }
+]

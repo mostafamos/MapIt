@@ -1,0 +1,8 @@
+{
+  "state": "WAITING_FOR_AUDIO",
+  "language": "ja",
+  "source": "source/infographic.png",
+  "food_entries": 25,
+  "narration_parts": "data/narration_parts.json",
+  "received_audio": []
+}

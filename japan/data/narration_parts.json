@@ -1,0 +1,77 @@
+[
+  {
+    "text": "narration/JA-01.txt",
+    "audio": "JA-01.mp3",
+    "segments": [
+      "intro",
+      "hokkaido",
+      "aomori",
+      "iwate"
+    ],
+    "characters": 153,
+    "utf8_bytes": 451
+  },
+  {
+    "text": "narration/JA-02.txt",
+    "audio": "JA-02.mp3",
+    "segments": [
+      "akita",
+      "yamagata",
+      "miyagi",
+      "niigata",
+      "ishikawa",
+      "gifu"
+    ],
+    "characters": 164,
+    "utf8_bytes": 482
+  },
+  {
+    "text": "narration/JA-03.txt",
+    "audio": "JA-03.mp3",
+    "segments": [
+      "nagano",
+      "tokyo",
+      "kanagawa",
+      "shizuoka",
+      "aichi"
+    ],
+    "characters": 149,
+    "utf8_bytes": 439
+  },
+  {
+    "text": "narration/JA-04.txt",
+    "audio": "JA-04.mp3",
+    "segments": [
+      "kyoto",
+      "osaka",
+      "tottori",
+      "hiroshima",
+      "ehime",
+      "kochi"
+    ],
+    "characters": 161,
+    "utf8_bytes": 473
+  },
+  {
+    "text": "narration/JA-05.txt",
+    "audio": "JA-05.mp3",
+    "segments": [
+      "fukuoka",
+      "nagasaki",
+      "kumamoto",
+      "kagoshima",
+      "okinawa"
+    ],
+    "characters": 146,
+    "utf8_bytes": 430
+  },
+  {
+    "text": "narration/JA-06.txt",
+    "audio": "JA-06.mp3",
+    "segments": [
+      "outro"
+    ],
+    "characters": 51,
+    "utf8_bytes": 153
+  }
+]
